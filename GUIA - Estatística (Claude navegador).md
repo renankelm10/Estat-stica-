@@ -2,7 +2,7 @@
 
 > **Como usar:** crie um Projeto no claude.ai, cole este arquivo inteiro nas *instruções do projeto*
 > (ou suba como arquivo de conhecimento) e envie a planilha nova + as questões.
-> Validado em 6 blocos (Q03–Q45): **37/37 confirmadas** até a Q39; Q40–Q45 aguardando gabarito.
+> Validado em 7 blocos (Q03–Q50): **48/48 corretas no gabarito oficial**.
 > Temas da P2 e **funções permitidas**: ver `05 - P2: temas e funções das aulas.md`.
 
 ---
@@ -165,5 +165,5 @@ Conta com quadrado: agrupar e elevar uma vez só, `=ARREDONDAR.PARA.CIMA((z*σ/e
 | 3 — Acidez Hamlin (histórica N(0,88; 0,12) × amostra, Q21–Q28) | 8/8 ✅ | 0,7262 · −1,2816 · 1,0044 · 0,5709 · 1,2816 · 12,93 % · 0,9807 · alternativa 3 |
 | 4 — Arroz, erro de amostragem com σ conhecido (Q29–Q34) | 6/6 ✅ | 1,96 · ±7,89 · 204,11 · ±3,94 · ±6,62 · alternativa 6 |
 | 5 — Estágios, tamanho de amostra (Q35–Q39) | 5/5 ✅ | 1,96 · 189 · 753 · 133 · ±1,74 |
-| 6 — Cookies, t de Student (Q40–Q45) | ⏳ aguardando | 4,47 · 2,9768 · ±3,44 · 37,36 · 63 · alternativa 4 |
-| 7 — Biblioteca, proporção (Q46–Q50) | ⏳ aguardando | ±4,80 p.p. · 60,20 % · 972 · 1.068 · 1.844 |
+| 6 — Cookies, t de Student (Q40–Q45) | 6/6 ✅ | 4,47 · 2,9768 · ±3,44 · 37,36 · 63 · alternativa 4 |
+| 7 — Biblioteca, proporção (Q46–Q50) | 5/5 ✅ | ±4,80 p.p. · 60,20 % · 972 · 1.068 · 1.844 |

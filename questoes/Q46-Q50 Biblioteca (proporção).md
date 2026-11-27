@@ -1,6 +1,6 @@
 # Q46–Q50 — Horário estendido da biblioteca (erro e tamanho de amostra para proporção)
 
-> Status: ⏳ aguardando gabarito oficial.
+> Status: ✅ **5/5 corretas no gabarito oficial.**
 
 ## Enunciado (literal)
 **Texto-base:** A biblioteca central testou um horário estendido, até as 23h, durante um mês. Ao final, entrevistou 380 alunos sorteados, e 247 aprovaram o novo horário. A direção trabalha com 95% de confiança. (obs.: p = 247/380)

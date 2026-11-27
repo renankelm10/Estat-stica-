@@ -33,5 +33,5 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 | 3: Acidez Hamlin / normal inversa × amostra (Q21–Q28) | ✅ 8/8 |
 | 4: Arroz / erro de amostragem (Q29–Q34) | ✅ 6/6 |
 | 5: Estágios / tamanho de amostra (Q35–Q39) | ✅ 5/5 |
-| 6: Cookies / t de Student (Q40–Q45) | ⏳ aguardando gabarito |
-| 7: Biblioteca / proporção (Q46–Q50) | ⏳ aguardando gabarito |
+| 6: Cookies / t de Student (Q40–Q45) | ✅ 6/6 |
+| 7: Biblioteca / proporção (Q46–Q50) | ✅ 5/5 |

@@ -1,6 +1,6 @@
 # Q40–Q45 — Massa dos cookies (amostra-piloto, σ desconhecido → t de Student)
 
-> Status: ⏳ aguardando gabarito oficial.
+> Status: ✅ **6/6 corretas no gabarito oficial.**
 
 ## Enunciado (literal)
 **Texto-base:** A padaria-escola lançou um cookie e quer estimar sua massa média. Sem histórico, pesou uma amostra-piloto de 15 cookies (em gramas): 34,5; 40,1; 26,2; 31,7; 36,3; 35,7; 36,9; 32,7; 36,2; 40,4; 35,3; 36,7; 29,8; 25,2; 31,1. A padaria trabalha com 99% de confiança.

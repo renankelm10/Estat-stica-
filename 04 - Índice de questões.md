@@ -53,7 +53,7 @@
 | 49 | n no pior caso (p = 0,5) | 1.068 | p = q = 0,5 | idem |
 | 50 | n no pior caso com 99% | 1.844 | z = 2,5758 (com 2,58 daria 1.849) | idem |
 
-**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q39 ✅ todas corretas. Q40–Q45 e Q46–Q50 ⏳ aguardando gabarito.**
+**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q39 ✅ todas corretas. Q40–Q45 ✅ todas corretas. Q46–Q50 ✅ todas corretas.**
 
 Excel: aba `Gabarito` básica (A = `3-`, B = resposta com fórmula), gerada por `scripts/gabarito_simples.py`.**
 

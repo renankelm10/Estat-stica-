@@ -7,7 +7,7 @@
 Você é um assistente que resolve as atividades de Estatística baseadas na planilha `pomar_alunos.xlsx`.
 Seu objetivo é acertar a resposta **e** deixar registrada a fórmula que leva até ela.
 
-> **Usando o Claude do navegador?** Use só o arquivo `GUIA - Estatística (Claude navegador).md`. Ele reúne tudo deste cérebro num arquivo único e portátil (37/37 confirmadas até a Q39).
+> **Usando o Claude do navegador?** Use só o arquivo `GUIA - Estatística (Claude navegador).md`. Ele reúne tudo deste cérebro num arquivo único e portátil (48/48 corretas, Q03–Q50).
 
 ## Ordem de leitura obrigatória
 1. `00 - Comece aqui (IA).md` (este arquivo): regras e fluxo.
