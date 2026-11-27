@@ -59,7 +59,7 @@
 | Q02 (cód. 3735) | rádio: arranjo com repetição, ≥ 1 Sertanejo | a 40.951 · b 100.000 · c 352 · d 706 · e 40,95 % · f 49,86 % | `questoes/P2-Q02 Rádio (arranjo com repetição).md` |
 | Q03 (cód. 5324) | gráfica: binomial n = 20, p = 6 % × p̂ 2026 | a 37,03 % · b 11,50 % · c 1,062 · d 9,180 % · e 27,66 % · f 29,66 % | `questoes/P2-Q03 Gráfica (binomial).md` |
 | Q04 (cód. 6768) | gráfica: uniforme U(30;50) × registros U(25;55) | a 15,00 % · b 5,774 · c 48 · d 30 · e 36,67 % · f 37,20 % | `questoes/P2-Q04 Gráfica (uniforme).md` |
-| Q05 (cód. 8962) | gráfica: alvura, normal + IC + tamanho de amostra | a 1,965 · b 72,20 % · c 10,51 % · d 53,79 % · e 88,19 · f 1,027 · g 83,07 · h 24 · i 1,254 · j 21 | `questoes/P2-Q05 Gráfica (normal e erro).md` |
+| Q05 (cód. 8962) | gráfica: alvura, normal + IC + tamanho de amostra | a 1,965 · b 72,20 % · c 6,557 % · d 53,79 % · e 88,19 · f 1,027 · g 83,07 · h 24 · i 1,254 · j 21 | `questoes/P2-Q05 Gráfica (normal e erro).md` |
 
 **Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q39 ✅ todas corretas. Q40–Q45 ✅ todas corretas. Q46–Q50 ✅ todas corretas.**
 
