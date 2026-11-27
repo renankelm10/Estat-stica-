@@ -38,6 +38,7 @@ Colunas D-A: `Amostra`, `Valor 1` … `Valor 10`.
   **Não** desproteger nem apagar nada; não mexer na coluna “Fórmula”.
 - `Aux1`–`Aux5` da `tbRadio`: vazias (bloqueadas pela proteção, mas o usuário **autorizou alterar o arquivo**). Usar como na Aula 10:
   coluna auxiliar com VERDADEIRO/FALSO por linha (`=E([@Tipo]="Gravado";…)`) e responder com `=CONT.SE(tbRadio[AuxN];VERDADEIRO)`.
+  Alargar Aux para ≥ 16, senão VERDADEIRO aparece como `#########` (só exibição).
   Uso atual: **Aux3** = perfil Q02 · **Aux4** = perfil Q02 + ≥ 1 Sertanejo · Aux1, Aux2, Aux5 livres.
 - 5 faixas ⇔ `tbRadio[Faixa 5]<>""` (conferido: nenhum bloco tem faixa vazia no meio).
 
