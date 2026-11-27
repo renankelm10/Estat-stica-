@@ -26,7 +26,7 @@
   As alternativas erradas trocam: o sinal da curtose (“achatada, abaixo de −2”), culpam a assimetria (que está ok), dizem que média = mediana = moda, ou inventam “mais de 5% fora do box plot”. **Conferir cada número citado em cada alternativa.**
 
 > ✅ **Resultado oficial do 1º questionário: Q03–Q12 TODAS CORRETAS** usando as respostas principais
-> (DESVPAD.A, MODO.ÚNICO, ≤ inclusivo, ≥/<, normal com s amostral arredondada para inteiro, CURT em excesso,
+> (DESVPAD.A, MODO.ÚNICO [hoje MODO.MULT, função da aula], ≤ inclusivo, ≥/<, normal com s amostral arredondada para inteiro, CURT em excesso,
 > outliers com QUARTIL.INC e 1,5·IQR, razão IQR/s, George & Mallery ±2). As linhas alternativas (x.1, x.2) NÃO foram necessárias.
 
 - **Normal teórica sem planilha** [Q13–Q19]: o enunciado dá μ e σ (“simétrica, em formato de sino”) e pede
@@ -48,7 +48,7 @@
 - **Tamanho de amostra com σ conhecido** [Q35–Q39]: “erro máximo de e, com c% de confiança” → `n = z²·σ²/e²`,
   sempre `ARREDONDAR.PARA.CIMA`. Variações: novo erro, nova confiança; orçamento ÷ custo unitário = n → erro pela `INT.CONFIANÇA.NORM`. ✅
 
-- **Erro com σ desconhecido** [Q40–Q43]: “sem histórico”, “amostra-piloto” → s da amostra e **t** (gl = n − 1):
+- **Erro com σ desconhecido** [Q40–Q45]: “sem histórico”, “amostra-piloto” → s da amostra e **t** (gl = n − 1):
   `INV.T.BC(α;gl)`, `INT.CONFIANÇA.T(α;s;n)`. n com t → **iterar** n = t²s²/e² até estabilizar (com z subestima). Dados listados no enunciado → aba própria com tabela (`tbCookies`). ⏳
 
 ## C. Pegadinhas confirmadas (✅ = validada pelo gabarito oficial)
@@ -64,5 +64,9 @@
 - **Enunciado com erro de digitação** [Q17]: “entre a média de 36” → ler “entre a média e 36”; registrar a alternativa. ✅
 
 ## D. Estilo do professor / das alternativas
-- As questões parecem ser de resposta numérica aberta (sem alternativas nos enunciados enviados até Q11).
-- A numeração começou em 3: Q01–Q02 não foram enviadas.
+- Cada bloco tem um **texto-base** + questões numéricas abertas e termina com **uma múltipla escolha** de síntese
+  (Q12, Q20, Q28, Q34, Q45) que reaproveita os números anteriores. As alternativas erradas invertem rótulos,
+  trocam z por t (ou o contrário), esquecem o √n, invertem “maior/menor” ou interpretam mal o intervalo de confiança.
+- Linguagem leiga: “oscilação típica” = desvio-padrão; “curva em formato de sino” = normal; “sem histórico” = σ desconhecido.
+- Numeração contínua entre blocos (começou em 3; Q01–Q02 não foram enviadas).
+- O enunciado costuma dizer se o quartil é inclusivo ou exclusivo; sem menção → `QUARTIL.INC`.

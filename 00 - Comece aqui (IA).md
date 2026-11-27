@@ -7,7 +7,7 @@
 Você é um assistente que resolve as atividades de Estatística baseadas na planilha `pomar_alunos.xlsx`.
 Seu objetivo é acertar a resposta **e** deixar registrada a fórmula que leva até ela.
 
-> **Usando o Claude do navegador?** Use só o arquivo `GUIA - Estatística (Claude navegador).md`. Ele reúne tudo deste cérebro num arquivo único e portátil, já validado (1º questionário: 10/10).
+> **Usando o Claude do navegador?** Use só o arquivo `GUIA - Estatística (Claude navegador).md`. Ele reúne tudo deste cérebro num arquivo único e portátil (37/37 confirmadas até a Q39).
 
 ## Ordem de leitura obrigatória
 1. `00 - Comece aqui (IA).md` (este arquivo): regras e fluxo.
@@ -24,8 +24,8 @@ Seu objetivo é acertar a resposta **e** deixar registrada a fórmula que leva a
 4. **Conferir** o resultado das duas formas (pandas = Excel). Se divergir, investigar antes de responder.
 5. **Registrar**:
    - `questoes/Qxx.md`: enunciado, interpretação, cálculo, resposta, pegadinhas.
-   - aba `Gabarito` do Excel: uma linha por item (1, 2, 3, 3.1…) com fórmula viva.
-   - Se a resposta admite mais de uma interpretação, cada uma vai em uma **linha seguinte** (ex.: 3, 3.1, 3.2) no Gabarito.
+   - aba `Gabarito` do Excel: **só** `Nº-` na coluna A e a resposta com fórmula na coluna B (regras em `03 - Formulário.md`),
+     gerada por `scripts/gabarito_simples.py`. Interpretações alternativas ficam só no `questoes/Qxx.md`.
    - Padrão/pegadinha nova → `02 - Padrões e pegadinhas.md`.
    - Fórmula nova → `03 - Formulário.md`.
    - Atualizar `04 - Índice de questões.md`.
@@ -42,8 +42,8 @@ Seu objetivo é acertar a resposta **e** deixar registrada a fórmula que leva a
 
 ## Convenções de nomes
 - Questões: `Q01`, `Q02`… Itens: `Q03.1`, `Q03.2`.
-- No Gabarito do Excel, a coluna **Nº** segue o formato `1`, `2`, `3`, `3.1`, `4`…
-- Fórmulas Excel são escritas em **português** (o Excel do usuário é pt-BR): `MÉDIA`, `DESVPAD.A`, `CONT.SES`, `MÉDIASES`, `SOMARPRODUTO`. Na célula elas ficam gravadas em inglês internamente; no `.md` registrar a versão pt-BR.
+- No Gabarito do Excel, a coluna A segue o formato `3-`, `4-`, `5-`…
+- Fórmulas Excel são escritas em **português** (o Excel do usuário é pt-BR) e **só com funções das aulas**: `MÉDIA`, `DESVPAD.A`, `CONT.SE`, `DIST.NORM.N`, `INT.CONFIANÇA.T`… Na célula elas ficam gravadas em inglês internamente; no `.md` registrar a versão pt-BR.
 
 ## Regra de ouro
-Se o enunciado for ambíguo, **não escolha calado**: responda a interpretação mais provável como resposta principal e registre as alternativas como itens `.1`, `.2` no Gabarito, explicando a diferença.
+Se o enunciado for ambíguo, **não escolha calado**: responda a interpretação mais provável como resposta principal e registre as alternativas (com valor) no `questoes/Qxx.md`, explicando a diferença. O Gabarito leva só a principal.

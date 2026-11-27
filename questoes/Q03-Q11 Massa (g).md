@@ -7,14 +7,16 @@
 Base: n = 5.000 · média = 183,6001 · s = 20,7426 (amostral) · σ = 20,7405 (populacional) · mediana = 183,5
 Q1 = 171,2 · Q3 = 195,4 (QUARTIL.INC = QUARTIL.EXC nesta coluna) · IQR = 24,2
 
+> `H` / `M` nas fórmulas = `tbPomar[Massa (g)]`; B1 = média (Q3), B2 = DP (Q4) na aba Gabarito.
+
 | Nº | Pergunta (resumo) | Resposta | Fórmula pt-BR |
 |---|---|---|---|
 | 3 | média | **183,60 g** | `=MÉDIA(H)` |
 | 4 | “afasta da média, 1 DP, é amostra” | **20,74 g** (20,7426) | `=DESVPAD.A(H)` |
 | 4.1 | se usasse populacional | 20,7405 | `=DESVPAD.P(H)` |
-| 5 | valor mais frequente | **187,7 g** (22 vezes) | `=MODO.ÚNICO(H)` |
-| 6 | % dentro de média ± 1 DP (inclusivo) | **73,80 %** (3.690 árvores) | `=SOMARPRODUTO(--(ABS(H-MÉDIA(H))<=DESVPAD.A(H)))/CONT.NÚM(H)` |
-| 7 | ≥ 190 e < 210 | **1.348** | `=CONT.SES(H;">=190";H;"<210")` |
+| 5 | valor mais frequente | **187,7 g** (22 vezes) | `=MODO.MULT(tbPomar[Massa (g)])` |
+| 6 | % dentro de média ± 1 DP (inclusivo) | **73,80 %** (3.690 árvores) | `=(CONT.SE(M;">="&B1-B2)-CONT.SE(M;">"&B1+B2))/CONT.VALORES(M)` |
+| 7 | ≥ 190 e < 210 | **1.348** | `=CONT.SE(M;">=190")-CONT.SE(M;">=210")` |
 | 8 | esperado se fosse normal | **1.386** (1.386,40) | `=(DIST.NORM.N(210;m;s;VERDADEIRO)-DIST.NORM.N(190;m;s;VERDADEIRO))*5000` |
 | 9 | achatamento / pico | **2,3200** (curtose em excesso) | `=CURT(H)` |
 | 9.1 | definição com normal = 3 | 5,32 | `=CURT(H)+3` |
@@ -22,7 +24,7 @@ Q1 = 171,2 · Q3 = 195,4 (QUARTIL.INC = QUARTIL.EXC nesta coluna) · IQR = 24,2
 | 11 | IQR ÷ DP | **1,1667** | `=(QUARTIL.INC(H;3)-QUARTIL.INC(H;1))/DESVPAD.A(H)` |
 | 11.1 | só o IQR | 24,20 g | |
 
-**Q12 (múltipla escolha, George & Mallery):** alternativa 5, **NÃO deve usar a normal**: assimetria 0,196 está ok, mas a curtose 2,32 passa de 2, e IQR/σ = 1,167 < 1,349 indica caudas pesadas. Fórmula: `=SE(E(ABS(DISTORÇÃO(H))<=2;ABS(CURT(H))<=2);"Pode";"Não")`.
+**Q12 (múltipla escolha, George & Mallery):** alternativa 5, **NÃO deve usar a normal**: assimetria 0,196 está ok, mas a curtose 2,32 passa de 2, e IQR/σ = 1,167 < 1,349 indica caudas pesadas. Gabarito: só o número, `=CURT(M)` → 2,32.
 
 ✅ **Todas as respostas principais (3 a 12) confirmadas no gabarito oficial.**
 

@@ -2,7 +2,8 @@
 
 > **Como usar:** crie um Projeto no claude.ai, cole este arquivo inteiro nas *instruções do projeto*
 > (ou suba como arquivo de conhecimento) e envie a planilha nova + as questões.
-> Versão 1 — validada no 1º questionário (pomar de laranjas, Q03–Q12: **10/10 corretas**).
+> Validado em 6 blocos (Q03–Q45): **37/37 confirmadas** até a Q39; Q40–Q45 aguardando gabarito.
+> Temas da P2 e **funções permitidas**: ver `05 - P2: temas e funções das aulas.md`.
 
 ---
 
@@ -21,9 +22,9 @@
 | “valor médio” | média | `MÉDIA` |
 | “quanto costuma se afastar do valor médio”, “oscilação típica”, “uma unidade de desvio-padrão” | desvio-padrão **amostral** | `DESVPAD.A` |
 | “lembrando que os registros são uma amostra” | confirma n−1 | `DESVPAD.A` / `VAR.A` |
-| “valor que aparece com maior frequência” | moda | `MODO.ÚNICO` |
-| “a no máximo k desvios-padrão (inclusivo), para mais ou para menos” | `|x − média| ≤ k·s` | `SOMARPRODUTO(--(ABS(x-MÉDIA(x))<=k*DESVPAD.A(x)))` |
-| “pelo menos A e menos de B” | `x ≥ A` e `x < B` | `CONT.SES(x;">="&A;x;"<"&B)` |
+| “valor que aparece com maior frequência” | moda | `MODO.MULT` |
+| “a no máximo k desvios-padrão (inclusivo), para mais ou para menos” | `|x − média| ≤ k·s` | `(CONT.SE(x;">="&m-k*s)-CONT.SE(x;">"&m+k*s))/CONT.VALORES(x)` |
+| “pelo menos A e menos de B” | `x ≥ A` e `x < B` | `CONT.SE(x;">="&A)-CONT.SE(x;">="&B)` |
 | “se seguissem exatamente a curva em formato de sino, com o valor médio e a oscilação típica da amostra” | normal(média, s amostral); esperado = P × n | `(DIST.NORM.N(B;m;s;VERDADEIRO)-DIST.NORM.N(A;m;s;VERDADEIRO))*n` |
 | “indicador de achatamento”, “concentração no pico” | curtose **em excesso** (normal = 0) | `CURT` |
 | “indicador de simetria/assimetria” | assimetria | `DISTORÇÃO` |
@@ -31,7 +32,6 @@
 | “amplitude ocupada pelos 50% centrais” | IQR = Q3 − Q1 | |
 | “IRQ/σ”, “IQR / oscilação típica” | razão IQR ÷ s | normal ≈ **1,349** |
 | “critério de George & Mallery” | assimetria **e** curtose entre −2 e +2 → pode usar a normal | |
-
 | “simétrica em torno da média, em formato de sino, com média μ e desvio-padrão σ” (sem planilha) | normal teórica com os parâmetros dados | `DIST.NORM.N(x;μ;σ;VERDADEIRO)` |
 | “a quantos desvios-padrão, e em que sentido” | z = (x − μ)/σ, com sinal (acima/abaixo) | `PADRONIZAR(x;μ;σ)` |
 | “chance de cair em uma dessas duas situações” (abaixo de a **ou** acima de b) | soma das duas caudas | `DIST.NORM.N(a;…)+1-DIST.NORM.N(b;…)` |
@@ -95,7 +95,7 @@ q1, q3 = x.quantile(.25), x.quantile(.75)              # = QUARTIL.INC
 q1e, q3e = np.percentile(x, 25, method="weibull"), np.percentile(x, 75, method="weibull")  # = QUARTIL.EXC
 iqr = q3 - q1; lo, hi = q1 - 1.5*iqr, q3 + 1.5*iqr
 vc = x.value_counts(); modas = vc[vc == vc.max()].index.tolist()
-moda_excel = next(v for v in x if v in modas)          # MODO.ÚNICO = 1ª que aparece
+moda_excel = next(v for v in x if v in modas)          # moda (MODO.MULT lista todas; se empatar, ver “empate de modas”)
 dentro = ((x - m).abs() <= s).sum()
 faixa = ((x >= A) & (x < B)).sum()
 p = norm.cdf(B, m, s) - norm.cdf(A, m, s)
@@ -104,7 +104,7 @@ out = ((x < lo) | (x > hi)).sum()
 
 r = {
  "n": n, "média": m, "mediana": x.median(), "DP amostral (DESVPAD.A)": s, "DP populacional": sp,
- "moda (MODO.ÚNICO)": moda_excel, "freq. da moda": vc.max(), "empate de modas": modas if len(modas) > 1 else "não",
+ "moda (MODO.MULT)": moda_excel, "freq. da moda": vc.max(), "empate de modas": modas if len(modas) > 1 else "não",
  "mín": x.min(), "máx": x.max(), "Q1 INC": q1, "Q3 INC": q3, "Q1 EXC": q1e, "Q3 EXC": q3e, "IQR": iqr,
  "% em ±1 DP (≤)": dentro / n * 100, "qtd em ±1 DP": dentro,
  f"qtd em [{A};{B})": faixa, "esperado normal": p * n, "esperado normal (inteiro)": round(p * n),
@@ -126,19 +126,19 @@ for k, v in r.items(): print(f"{k:28s} {v}")
 Coluna sempre como `tabela[coluna]` (ex.: `=MÉDIA(tbPomar[Massa (g)])`); fórmula curta, pode apontar para outra resposta; sem `ARRED`.
 Múltipla escolha/discursiva: **sem texto na célula**, só a fórmula do número que justifica a resposta.
 
-| Medida | Fórmula |
+| Medida | Fórmula (x = `tbPomar[Coluna]`) |
 |---|---|
-| média / mediana | `=MÉDIA(x)` / `=MED(x)` |
+| média / mediana / moda | `=MÉDIA(x)` / `=MED(x)` / `=MODO.MULT(x)` |
 | DP amostral | `=DESVPAD.A(x)` |
-| moda | `=MODO.ÚNICO(x)` |
-| % em ±1 DP | `=SOMARPRODUTO(--(ABS(x-MÉDIA(x))<=DESVPAD.A(x)))/CONT.NÚM(x)` |
-| contagem [A;B) | `=CONT.SES(x;">="&A;x;"<"&B)` |
-| esperado normal | `=(DIST.NORM.N(B;MÉDIA(x);DESVPAD.A(x);VERDADEIRO)-DIST.NORM.N(A;MÉDIA(x);DESVPAD.A(x);VERDADEIRO))*CONT.NÚM(x)` |
+| % em ±1 DP (inclusivo) | `=(CONT.SE(x;">="&B1-B2)-CONT.SE(x;">"&B1+B2))/CONT.VALORES(x)` (B1 = média, B2 = DP) |
+| contagem [A;B) | `=CONT.SE(x;">="&A)-CONT.SE(x;">="&B)` |
+| esperado normal | `=(DIST.NORM.N(B;B1;B2;VERDADEIRO)-DIST.NORM.N(A;B1;B2;VERDADEIRO))*CONT.VALORES(x)` |
 | curtose / assimetria | `=CURT(x)` / `=DISTORÇÃO(x)` |
-| outliers | `=SOMARPRODUTO((x<Q1-1,5*(Q3-Q1))+(x>Q3+1,5*(Q3-Q1)))` com `Q1=QUARTIL.INC(x;1)` |
+| outliers | `=CONT.SE(x;"<"&Q1-1,5*(Q3-Q1))+CONT.SE(x;">"&Q3+1,5*(Q3-Q1))` com `Q1=QUARTIL.INC(x;1)` |
 | IQR/σ | `=(QUARTIL.INC(x;3)-QUARTIL.INC(x;1))/DESVPAD.A(x)` |
-| George & Mallery | `=SE(E(ABS(DISTORÇÃO(x))<=2;ABS(CURT(x))<=2);"Pode usar normal";"Não")` |
-| condicional por grupo | `=MÉDIASES(x;grupo;"Nome")`, `=DESVPAD.A(FILTRO(x;grupo="Nome"))` |
+| George & Mallery | só o número: `=CURT(x)` (e `=DISTORÇÃO(x)`), comparar com ±2 |
+| grupo (matricial) | `{=MÉDIA(SE(grupo="Nome";x))}`, `{=DESVPAD.A(SE(grupo="Nome";x))}`, `{=SOMA((grupo="Nome")*(x>=lim))}` |
+| normal, erro, tamanho de amostra | ver `03 - Formulário.md` |
 
 ## 7. Exemplo resolvido (1º questionário, Massa dos frutos, n = 5.000) ✅
 | Nº | Pergunta | Resposta |
@@ -152,7 +152,7 @@ Múltipla escolha/discursiva: **sem texto na célula**, só a fórmula do númer
 | 9 | curtose | 2,32 |
 | 10 | outliers box plot | 158 |
 | 11 | IQR/σ | 1,1667 |
-| 12 | George & Mallery | “Não deve usar: assimetria pequena, mas curtose > 2 e IQR/σ indica caudas pesadas” |
+| 12 | George & Mallery | alternativa 5: não deve usar (curtose 2,32 > 2) |
 
 ## 8. Histórico de validação
 | Questionário | Resultado | Lições novas |
