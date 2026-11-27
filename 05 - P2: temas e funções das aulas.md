@@ -47,6 +47,19 @@
 | Unicaudal | `=INV.T(1-α;gl)` e `=INT.CONFIANÇA.T(2*α;s;n)` |
 | Tamanho de amostra | sem função: `n = z²·σ²/e²` ou `z²·p·q/e²` → `=ARREDONDAR.PARA.CIMA(n;0)`; população finita: fator `√((N−n)/(N−1))` manual |
 
+## ⚠️ Nome certo da função (pt-BR × nome interno)
+Ao gravar por script, usar a versão **nova** (com `_xlfn.`), senão o Excel mostra o nome antigo sem ponto:
+| Aula (pt-BR) | Interno correto | Errado (legado → aparece como) |
+|---|---|---|
+| `DISTR.BINOM` | `_xlfn.BINOM.DIST` | `BINOMDIST` → DISTRBINOM |
+| `DIST.POISSON` | `_xlfn.POISSON.DIST` | `POISSON` → POISSON |
+| `DISTR.EXPON` | `_xlfn.EXPON.DIST` | `EXPONDIST` → DISTEXPON |
+| `DIST.NORM.N` / `INV.NORM.N` | `_xlfn.NORM.DIST` / `_xlfn.NORM.INV` | `NORMDIST` → DIST.NORM |
+| `INV.NORMP.N` / `DIST.NORMP.N` | `_xlfn.NORM.S.INV` / `_xlfn.NORM.S.DIST` | `NORMSINV` → INV.NORMP |
+| `PERMUTAS` / `COMBINA` | `_xlfn.PERMUTATIONA` / `_xlfn.COMBINA` | — |
+| `INT.CONFIANÇA.NORM` / `.T` | `_xlfn.CONFIDENCE.NORM` / `_xlfn.CONFIDENCE.T` | `CONFIDENCE` → INT.CONFIANÇA |
+| `INV.T.BC` | `_xlfn.T.INV.2T` | `TINV` → INVT |
+
 ## Trocas feitas no Gabarito (mesmo resultado, função da aula)
 | Nº | Antes | Agora |
 |---|---|---|

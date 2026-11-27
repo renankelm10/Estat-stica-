@@ -31,6 +31,7 @@ Linha de **folders**: pelo histórico do fornecedor, P(exemplar fora do padrão)
 | 3-f | N8 | **29,66 %** (264 de 890) | `{=SOMA((tbGrafica[Material]="Folder")*(tbGrafica[Defeituosos]>=3))/CONT.SE(tbGrafica[Material];"Folder")}` |
 
 ## Armadilhas
+- Função: `DISTR.BINOM` = `_xlfn.BINOM.DIST` (corrigido; `BINOMDIST` apareceria como DISTRBINOM).
 - Só `tbGrafica` (5.000 lotes). Com as linhas escondidas: 1.117 folders, p̂ = 9,221 % e 29,54 % (errado).
 - “No mínimo 3” = ≥ 3 → 1 − F(2), não 1 − F(3).
 - 3-d é a chance **por exemplar** (÷ 20), não por lote.
