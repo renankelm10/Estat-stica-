@@ -64,6 +64,7 @@ L = [
     ("36", "=ARREDONDAR.PARA.CIMA(B33^2*14^2/2^2;0)", "0"),
     ("37", "=ARREDONDAR.PARA.CIMA(B33^2*14^2/1^2;0)", "0"),
     ("38", "=ARREDONDAR.PARA.CIMA(INV.NORMP.N(0,05)^2*14^2/2^2;0)", "0"),
+    ("39", "=INT.CONFIANÇA.NORM(0,05;14;2000/8)", "0.00"),  # n = 250 questionários
 ]
 
 PT_EN = [  # nomes mais longos primeiro

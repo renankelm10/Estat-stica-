@@ -36,12 +36,13 @@
 | 32 | margem com n = 80 | ± 3,94 g | erro ÷ √4 | idem |
 | 33 | margem com 90% | ± 6,62 g | α = 0,10 | idem |
 | 34 | atende a meta de 200 g? | alternativa 6 (204,1 > 200) | interpretação do IC | idem |
-| 35 | estágios: z da faixa central 95% | 1,96 | `ABS(INV.NORMP.N(α/2))` | `questoes/Q35-Q38 Estágios (tamanho de amostra).md` |
+| 35 | estágios: z da faixa central 95% | 1,96 | `ABS(INV.NORMP.N(α/2))` | `questoes/Q35-Q39 Estágios (tamanho de amostra).md` |
 | 36 | n para erro 2 min (σ = 14) | 189 | z²σ²/e², arredondar para cima | idem |
 | 37 | n para erro 1 min | 753 | erro ÷ 2 → n × 4 | idem |
 | 38 | n com 90% | 133 | z = 1,645 | idem |
+| 39 | erro com orçamento (n = 2000/8 = 250) | ± 1,74 min | orçamento fixa n | idem |
 
-**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q38 ⏳ aguardando gabarito.**
+**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q39 ⏳ aguardando gabarito.**
 
 Excel: aba `Gabarito` básica (A = `3-`, B = resposta com fórmula), gerada por `scripts/gabarito_simples.py`.**
 
