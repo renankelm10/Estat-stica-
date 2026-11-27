@@ -48,6 +48,9 @@
 - **Tamanho de amostra com σ conhecido** [Q35–Q39]: “erro máximo de e, com c% de confiança” → `n = z²·σ²/e²`,
   sempre `ARREDONDAR.PARA.CIMA`. Variações: novo erro, nova confiança; orçamento ÷ custo unitário = n → erro pela `INT.CONFIANÇA.NORM`. ✅
 
+- **Erro com σ desconhecido** [Q40–Q43]: “sem histórico”, “amostra-piloto” → s da amostra e **t** (gl = n − 1):
+  `INV.T.BC(α;gl)`, `INT.CONFIANÇA.T(α;s;n)`. Dados listados no enunciado → aba própria com tabela (`tbCookies`). ⏳
+
 ## C. Pegadinhas confirmadas (✅ = validada pelo gabarito oficial)
 - **“Lembrando que é uma amostra”** [Q04] → `DESVPAD.A` (n−1). Na Massa, A e P só diferem na 4ª casa (20,7426 × 20,7405).
 - **“no máximo 1 DP (inclusivo), para mais ou para menos”** [Q06] → `ABS(x−média) <= s` (≤, não <).

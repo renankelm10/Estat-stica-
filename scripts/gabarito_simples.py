@@ -15,6 +15,7 @@ import re
 from pathlib import Path
 
 import openpyxl
+from openpyxl.worksheet.table import Table, TableStyleInfo
 from openpyxl.worksheet.formula import ArrayFormula
 
 ARQ = Path(__file__).resolve().parent.parent / "pomar_alunos.xlsx"
@@ -65,13 +66,25 @@ L = [
     ("37", "=ARREDONDAR.PARA.CIMA(B33^2*14^2/1^2;0)", "0"),
     ("38", "=ARREDONDAR.PARA.CIMA(INV.NORMP.N(0,05)^2*14^2/2^2;0)", "0"),
     ("39", "=INT.CONFIANÇA.NORM(0,05;14;2000/8)", "0.00"),  # n = 250 questionários
+    # Q40–Q43: cookies, amostra-piloto (aba Cookies, tabela tbCookies), σ desconhecido → t, 99%. B38 = Q40, B40 = Q42.
+    ("40", "=DESVPAD.A(tbCookies[Massa (g)])", "0.00"),
+    ("41", "=INV.T.BC(0,01;CONT.VALORES(tbCookies[Massa (g)])-1)", "0.0000"),
+    ("42", "=INT.CONFIANÇA.T(0,01;B38;CONT.VALORES(tbCookies[Massa (g)]))", "0.00"),
+    ("43", "=MÉDIA(tbCookies[Massa (g)])+B40", "0.00"),
 ]
+
+# Dados que vêm no enunciado viram uma aba com tabela, para usar tabela[coluna].
+DADOS = {
+    "Cookies": ("tbCookies", "Massa (g)",
+                [34.5, 40.1, 26.2, 31.7, 36.3, 35.7, 36.9, 32.7, 36.2, 40.4, 35.3, 36.7, 29.8, 25.2, 31.1]),
+}
 
 PT_EN = [  # nomes mais longos primeiro
     ("CONT.VALORES", "COUNTA"), ("CONT.SE", "COUNTIF"), ("SOMA", "SUM"), ("MODO.MULT", "_xlfn.MODE.MULT"),
     ("DESVPAD.A", "_xlfn.STDEV.S"),
     ("DIST.NORM.N", "_xlfn.NORM.DIST"), ("QUARTIL.INC", "_xlfn.QUARTILE.INC"),
     ("INV.NORM.N", "_xlfn.NORM.INV"), ("INV.NORMP.N", "_xlfn.NORM.S.INV"), ("INT.CONFIANÇA.NORM", "_xlfn.CONFIDENCE.NORM"), ("ARREDONDAR.PARA.CIMA", "ROUNDUP"),
+    ("INT.CONFIANÇA.T", "_xlfn.CONFIDENCE.T"), ("INV.T.BC", "_xlfn.T.INV.2T"),
     ("PADRONIZAR", "STANDARDIZE"), ("CURT", "KURT"), ("MÉDIA", "AVERAGE"), ("SE", "IF"), ("E", "AND"),
 ]
 
@@ -92,6 +105,16 @@ def main():
     wb = openpyxl.load_workbook(ARQ)
     if "Gabarito" in wb.sheetnames:
         del wb["Gabarito"]
+    for aba, (tab, col, vals) in DADOS.items():
+        if aba in wb.sheetnames:
+            continue
+        ws = wb.create_sheet(aba)
+        ws.append([col])
+        for v in vals:
+            ws.append([v])
+        tb = Table(displayName=tab, ref=f"A1:A{len(vals) + 1}")
+        tb.tableStyleInfo = TableStyleInfo(name="TableStyleMedium2", showRowStripes=True)
+        ws.add_table(tb)
     ws = wb.create_sheet("Gabarito")
     for num, pt, fmt in L:
         if pt.startswith("{"):  # fórmula matricial (Ctrl+Shift+Enter): {=...}

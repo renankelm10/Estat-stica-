@@ -41,8 +41,12 @@
 | 37 | n para erro 1 min | 753 | erro ÷ 2 → n × 4 | idem |
 | 38 | n com 90% | 133 | z = 1,645 | idem |
 | 39 | erro com orçamento (n = 2000/8 = 250) | ± 1,74 min | orçamento fixa n | idem |
+| 40 | cookies: DP da amostra-piloto | 4,47 g | DESVPAD.A | `questoes/Q40-Q43 Cookies (t de Student).md` |
+| 41 | valor da distribuição para 99% | t = 2,9768 (gl 14) | sem histórico → t | idem |
+| 42 | margem de erro | ± 3,44 g | INT.CONFIANÇA.T | idem |
+| 43 | maior média compatível | 37,36 g | média + erro | idem |
 
-**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q39 ✅ todas corretas.**
+**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q39 ✅ todas corretas. Q40–Q43 ⏳ aguardando gabarito.**
 
 Excel: aba `Gabarito` básica (A = `3-`, B = resposta com fórmula), gerada por `scripts/gabarito_simples.py`.**
 

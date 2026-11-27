@@ -10,6 +10,7 @@
 5. **Questão de múltipla escolha/discursiva: sem texto.** A célula traz só a fórmula do número que justifica
    a resposta (Q12 `=CURT(...)` → 2,32; Q20 `=PADRONIZAR(31;24;4)` → 1,75; Q28 `=B24` → 12,93 %).
 6. Normal com média/DP do enunciado: números direto, `=DIST.NORM.N(25;32;6;VERDADEIRO)`.
+6b. Dados listados no enunciado → aba própria com tabela (ex.: aba `Cookies`, `tbCookies[Massa (g)]`), criada pelo script.
 7. Gerar com `scripts/gabarito_simples.py` e **recalcular no LibreOffice** para gravar os valores
    (senão visualizadores mostram a célula vazia):
    `soffice --headless --calc --convert-to xlsx:"Calc MS Excel 2007 XML" --outdir /tmp/out pomar_alunos.xlsx` e copiar de volta.
