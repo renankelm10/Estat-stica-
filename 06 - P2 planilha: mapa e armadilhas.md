@@ -36,8 +36,9 @@ Colunas D-A: `Amostra`, `Valor 1` … `Valor 10`.
 - Linha “cód.” = código da versão da questão (vem no enunciado; confirmar).
 - Abas de dados estão **protegidas sem senha**; só a área de resposta e as tabelas estão desbloqueadas.
   **Não** desproteger nem apagar nada; não mexer na coluna “Fórmula”.
-- `Aux1`–`Aux5` da `tbRadio` estão vazias mas **BLOQUEADAS** (aba protegida). Não desproteger: fazer a contagem direto na
-  célula de resposta com `SOMA((cond1)*(cond2)…)` matricial. “Ao menos um X” = perfil − perfil sem nenhum X.
+- `Aux1`–`Aux5` da `tbRadio`: vazias (bloqueadas pela proteção, mas o usuário **autorizou alterar o arquivo**). Usar como na Aula 10:
+  coluna auxiliar com VERDADEIRO/FALSO por linha (`=E([@Tipo]="Gravado";…)`) e responder com `=CONT.SE(tbRadio[AuxN];VERDADEIRO)`.
+  Uso atual: **Aux3** = perfil Q02 · **Aux4** = perfil Q02 + ≥ 1 Sertanejo · Aux1, Aux2, Aux5 livres.
 - 5 faixas ⇔ `tbRadio[Faixa 5]<>""` (conferido: nenhum bloco tem faixa vazia no meio).
 
 ## 3. ⚠️ Armadilhas (dados escondidos)
