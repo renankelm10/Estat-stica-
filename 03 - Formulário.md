@@ -9,6 +9,8 @@
 2. **Coluna = tabela[coluna]**: `=MÉDIA(tbPomar[Massa (g)])`, nunca `Pomar!H2:H5001`.
 3. Fórmula curta; pode apontar para outra resposta (ex.: `B1` = média, `B2` = DP).
 4. Sem `ARRED`: só o formato da célula (% nas probabilidades). Exceção: tamanho de amostra → `ARREDONDAR.PARA.CIMA`.
+4b. **Conta com quadrado: agrupar e elevar uma vez só.** n = `(z*σ/e)^2`, nunca `z^2*σ^2/e^2`.
+    Ex.: Q36 `=ARREDONDAR.PARA.CIMA((B33*14/2)^2;0)` · Q44 `=ARREDONDAR.PARA.CIMA((INV.T.BC(0,01;62)*B38/1,5)^2;0)`.
 5. **Múltipla escolha/discursiva: sem texto.** Só a fórmula do número que justifica a resposta
    (Q12 `=CURT(M)` → 2,32; Q20 `=PADRONIZAR(31;24;4)` → 1,75; Q28 `=B24` → 12,93 %; Q34 `=B29` → 204,11; Q45 `=B42` → 63).
 6. Parâmetros dados no enunciado (μ, σ, n, α): números direto na fórmula, `=DIST.NORM.N(25;32;6;VERDADEIRO)`.

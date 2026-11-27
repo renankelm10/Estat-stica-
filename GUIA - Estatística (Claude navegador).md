@@ -125,6 +125,7 @@ for k, v in r.items(): print(f"{k:28s} {v}")
 **Padrão de entrega:** no Excel, só duas colunas: A = `3-`, B = resposta com a fórmula (sem cabeçalho, cores ou auxiliares).
 Coluna sempre como `tabela[coluna]` (ex.: `=MÉDIA(tbPomar[Massa (g)])`); fórmula curta, pode apontar para outra resposta; sem `ARRED`.
 Múltipla escolha/discursiva: **sem texto na célula**, só a fórmula do número que justifica a resposta.
+Conta com quadrado: agrupar e elevar uma vez só, `=ARREDONDAR.PARA.CIMA((z*σ/e)^2;0)`.
 
 | Medida | Fórmula (x = `tbPomar[Coluna]`) |
 |---|---|
