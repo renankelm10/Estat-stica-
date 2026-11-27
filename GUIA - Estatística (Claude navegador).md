@@ -158,4 +158,4 @@ Múltipla escolha/discursiva: **sem texto na célula**, só a fórmula do númer
 | 2 — Ônibus Intercamp (normal teórica, Q13–Q20) | 8/8 ✅ | μ = 32, σ = 6: 12,17 % · +1,67 · 4,78 % · 58,89 % · 24,75 % · 13,90 % · 14 viagens · Q20 alternativa 1 (z 1,75 × 1,50) |
 | 3 — Acidez Hamlin (histórica N(0,88; 0,12) × amostra, Q21–Q28) | 8/8 ✅ | 0,7262 · −1,2816 · 1,0044 · 0,5709 · 1,2816 · 12,93 % · 0,9807 · alternativa 3 |
 | 4 — Arroz, erro de amostragem com σ conhecido (Q29–Q34) | 6/6 ✅ | 1,96 · ±7,89 · 204,11 · ±3,94 · ±6,62 · alternativa 6 |
-| 5 — Estágios, tamanho de amostra (Q35–Q39) | ⏳ aguardando | 1,96 · 189 · 753 · 133 · ±1,74 |
+| 5 — Estágios, tamanho de amostra (Q35–Q39) | 5/5 ✅ | 1,96 · 189 · 753 · 133 · ±1,74 |

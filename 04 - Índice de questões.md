@@ -42,7 +42,7 @@
 | 38 | n com 90% | 133 | z = 1,645 | idem |
 | 39 | erro com orçamento (n = 2000/8 = 250) | ± 1,74 min | orçamento fixa n | idem |
 
-**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q39 ⏳ aguardando gabarito.**
+**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q39 ✅ todas corretas.**
 
 Excel: aba `Gabarito` básica (A = `3-`, B = resposta com fórmula), gerada por `scripts/gabarito_simples.py`.**
 

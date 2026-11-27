@@ -1,6 +1,6 @@
 # Q35–Q39 — Deslocamento dos estagiários (tamanho de amostra, σ conhecido)
 
-> Status: ⏳ aguardando gabarito oficial.
+> Status: ✅ **5/5 corretas no gabarito oficial.**
 
 ## Enunciado (literal)
 **Texto-base:** A central de estágios quer estimar o tempo médio de deslocamento dos estagiários até o local de estágio. O cadastro completo do ano passado mostrou que a oscilação típica desse tempo é de 14 minutos, valor que será mantido. A estimativa deve ter erro máximo de 2 minutos, para mais ou para menos, com 95% de confiança.

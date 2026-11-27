@@ -32,4 +32,4 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 | 2: Ônibus Intercamp / normal teórica (Q13–Q20) | ✅ 8/8 |
 | 3: Acidez Hamlin / normal inversa × amostra (Q21–Q28) | ✅ 8/8 |
 | 4: Arroz / erro de amostragem (Q29–Q34) | ✅ 6/6 |
-| 5: Estágios / tamanho de amostra (Q35–Q39) | ⏳ aguardando gabarito |
+| 5: Estágios / tamanho de amostra (Q35–Q39) | ✅ 5/5 |

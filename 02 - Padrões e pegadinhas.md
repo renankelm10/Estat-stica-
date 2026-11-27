@@ -46,7 +46,7 @@
   múltipla escolha de interpretação do IC (intervalo é da média, não das unidades; 95% dos intervalos contêm μ). ✅
 
 - **Tamanho de amostra com σ conhecido** [Q35–Q39]: “erro máximo de e, com c% de confiança” → `n = z²·σ²/e²`,
-  sempre `ARREDONDAR.PARA.CIMA`. Variações: novo erro, nova confiança; orçamento ÷ custo unitário = n → erro pela `INT.CONFIANÇA.NORM`. ⏳
+  sempre `ARREDONDAR.PARA.CIMA`. Variações: novo erro, nova confiança; orçamento ÷ custo unitário = n → erro pela `INT.CONFIANÇA.NORM`. ✅
 
 ## C. Pegadinhas confirmadas (✅ = validada pelo gabarito oficial)
 - **“Lembrando que é uma amostra”** [Q04] → `DESVPAD.A` (n−1). Na Massa, A e P só diferem na 4ª casa (20,7426 × 20,7405).
