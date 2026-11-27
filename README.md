@@ -20,6 +20,7 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 | `02 - Padrões e pegadinhas.md` | Padrões e pegadinhas, com a questão de origem |
 | `03 - Formulário.md` | Fórmulas Excel pt-BR ↔ estatística |
 | `04 - Índice de questões.md` | Questões resolvidas e status |
+| `Prompt IA - Estatística.docx` | Prompt básico para colar em qualquer IA + link do repositório |
 | `06 - P2 planilha: mapa e armadilhas.md` | **Mapa da planilha da P2**: abas, tabelas, células de resposta e dados escondidos |
 | `05 - P2: temas e funções das aulas.md` | Temas da P2 e **funções permitidas** (extraídas das Aulas 09–14) |
 | `questoes/` | Resolução detalhada por bloco de questões |
