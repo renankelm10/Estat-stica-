@@ -51,7 +51,7 @@
 - **Erro com σ desconhecido** [Q40–Q45]: “sem histórico”, “amostra-piloto” → s da amostra e **t** (gl = n − 1):
   `INV.T.BC(α;gl)`, `INT.CONFIANÇA.T(α;s;n)`. n com t → **iterar** n = t²s²/e² até estabilizar (com z subestima). Dados listados no enunciado → aba própria com tabela (`tbCookies`). ⏳
 
-- **Proporção** [Q46–Q49]: “x de n aprovaram” → p = x/n; erro = `INT.CONFIANÇA.NORM(α;RAIZ(p*q);n)` (em p.p.);
+- **Proporção** [Q46–Q50]: “x de n aprovaram” → p = x/n; erro = `INT.CONFIANÇA.NORM(α;RAIZ(p*q);n)` (em p.p.);
   n = `(z/e)^2*p*q` para cima; “pior caso” / “sem usar o resultado anterior” → p = q = 0,5. ⏳
 
 ## C. Pegadinhas confirmadas (✅ = validada pelo gabarito oficial)

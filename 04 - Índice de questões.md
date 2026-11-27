@@ -47,12 +47,13 @@
 | 43 | maior média compatível | 37,36 g | média + erro | idem |
 | 44 | n para erro 1,5 g (t, iterando) | 63 | com z daria 59 | idem |
 | 45 | piloto basta? | alternativa 4 (63 × 59) | t × z | idem |
-| 46 | biblioteca: erro da proporção (p = 0,65, n = 380) | ± 4,80 p.p. | σ = RAIZ(p·q) | `questoes/Q46-Q49 Biblioteca (proporção).md` |
+| 46 | biblioteca: erro da proporção (p = 0,65, n = 380) | ± 4,80 p.p. | σ = RAIZ(p·q) | `questoes/Q46-Q50 Biblioteca (proporção).md` |
 | 47 | menor % compatível | 60,20 % | p − e | idem |
 | 48 | n para e = 3% com p = 0,65 | 972 | z²pq/e², para cima | idem |
 | 49 | n no pior caso (p = 0,5) | 1.068 | p = q = 0,5 | idem |
+| 50 | n no pior caso com 99% | 1.844 | z = 2,5758 (com 2,58 daria 1.849) | idem |
 
-**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q39 ✅ todas corretas. Q40–Q45 e Q46–Q49 ⏳ aguardando gabarito.**
+**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas. Q35–Q39 ✅ todas corretas. Q40–Q45 e Q46–Q50 ⏳ aguardando gabarito.**
 
 Excel: aba `Gabarito` básica (A = `3-`, B = resposta com fórmula), gerada por `scripts/gabarito_simples.py`.**
 

@@ -79,6 +79,7 @@ L = [
     ("47", "=0,65-B44", "0.00%"),
     ("48", "=ARREDONDAR.PARA.CIMA((ABS(INV.NORMP.N(0,025))/0,03)^2*0,65*0,35;0)", "0"),
     ("49", "=ARREDONDAR.PARA.CIMA((ABS(INV.NORMP.N(0,025))/0,03)^2*0,5*0,5;0)", "0"),
+    ("50", "=ARREDONDAR.PARA.CIMA((ABS(INV.NORMP.N(0,005))/0,03)^2*0,5*0,5;0)", "0"),
 ]
 
 # Dados que vêm no enunciado viram uma aba com tabela, para usar tabela[coluna].

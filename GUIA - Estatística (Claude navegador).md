@@ -166,4 +166,4 @@ Conta com quadrado: agrupar e elevar uma vez só, `=ARREDONDAR.PARA.CIMA((z*σ/e
 | 4 — Arroz, erro de amostragem com σ conhecido (Q29–Q34) | 6/6 ✅ | 1,96 · ±7,89 · 204,11 · ±3,94 · ±6,62 · alternativa 6 |
 | 5 — Estágios, tamanho de amostra (Q35–Q39) | 5/5 ✅ | 1,96 · 189 · 753 · 133 · ±1,74 |
 | 6 — Cookies, t de Student (Q40–Q45) | ⏳ aguardando | 4,47 · 2,9768 · ±3,44 · 37,36 · 63 · alternativa 4 |
-| 7 — Biblioteca, proporção (Q46–Q49) | ⏳ aguardando | ±4,80 p.p. · 60,20 % · 972 · 1.068 |
+| 7 — Biblioteca, proporção (Q46–Q50) | ⏳ aguardando | ±4,80 p.p. · 60,20 % · 972 · 1.068 · 1.844 |
