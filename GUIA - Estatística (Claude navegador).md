@@ -46,6 +46,7 @@
 | “custa R$ c cada, orçamento R$ B, menor erro possível” | n = B/c → erro | `=INT.CONFIANÇA.NORM(α;σ;B/c)` |
 | “sem histórico”, “amostra-piloto” (só s da amostra) | t de Student, gl = n − 1 | `INV.T.BC(α;gl)`, `INT.CONFIANÇA.T(α;s;n)` |
 | “valor da distribuição adequada que delimita a faixa central” | t (σ desconhecido) ou z (σ conhecido) | `INV.T.BC` / `ABS(INV.NORMP.N(α/2))` |
+| “quantos precisam ser pesados” mantendo s da piloto (σ desconhecido) | iterar n = t²s²/e² (gl = n − 1) até estabilizar | `=ARREDONDAR.PARA.CIMA(INV.T.BC(α;n-1)^2*s^2/e^2;0)` |
 | “a mais fora do padrão em relação à própria linha/grupo” | maior escore z (cada um com sua média e DP) | `PADRONIZAR` de cada um |
 
 ✅ = validado no gabarito oficial (inclusive as 4 linhas da normal teórica, Q13–Q20).
@@ -161,4 +162,4 @@ Múltipla escolha/discursiva: **sem texto na célula**, só a fórmula do númer
 | 3 — Acidez Hamlin (histórica N(0,88; 0,12) × amostra, Q21–Q28) | 8/8 ✅ | 0,7262 · −1,2816 · 1,0044 · 0,5709 · 1,2816 · 12,93 % · 0,9807 · alternativa 3 |
 | 4 — Arroz, erro de amostragem com σ conhecido (Q29–Q34) | 6/6 ✅ | 1,96 · ±7,89 · 204,11 · ±3,94 · ±6,62 · alternativa 6 |
 | 5 — Estágios, tamanho de amostra (Q35–Q39) | 5/5 ✅ | 1,96 · 189 · 753 · 133 · ±1,74 |
-| 6 — Cookies, t de Student (Q40–Q43) | ⏳ aguardando | 4,47 · 2,9768 · ±3,44 · 37,36 |
+| 6 — Cookies, t de Student (Q40–Q45) | ⏳ aguardando | 4,47 · 2,9768 · ±3,44 · 37,36 · 63 · alternativa 4 |
