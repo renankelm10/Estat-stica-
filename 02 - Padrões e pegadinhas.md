@@ -43,7 +43,7 @@
 
 - **Erro de amostragem com σ conhecido** [Q29–Q34]: “por anos de controle, a oscilação típica é X” → z e `INT.CONFIANÇA.NORM(α;σ;n)`.
   Variações pedidas: z da confiança, margem, limite inferior (média − erro), novo n, nova confiança e
-  múltipla escolha de interpretação do IC (intervalo é da média, não das unidades; 95% dos intervalos contêm μ). ⏳
+  múltipla escolha de interpretação do IC (intervalo é da média, não das unidades; 95% dos intervalos contêm μ). ✅
 
 ## C. Pegadinhas confirmadas (✅ = validada pelo gabarito oficial)
 - **“Lembrando que é uma amostra”** [Q04] → `DESVPAD.A` (n−1). Na Massa, A e P só diferem na 4ª casa (20,7426 × 20,7405).
