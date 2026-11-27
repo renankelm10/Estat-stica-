@@ -37,7 +37,7 @@
 | 33 | margem com 90% | ± 6,62 g | α = 0,10 | idem |
 | 34 | atende a meta de 200 g? | alternativa 6 (204,1 > 200) | interpretação do IC | idem |
 
-**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ⏳ aguardando gabarito.**
+**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ✅ todas corretas.**
 
 Excel: aba `Gabarito` básica (A = `3-`, B = resposta com fórmula), gerada por `scripts/gabarito_simples.py`.**
 

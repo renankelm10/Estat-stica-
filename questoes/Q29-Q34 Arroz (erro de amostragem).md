@@ -1,6 +1,6 @@
 # Q29–Q34 — Porções de arroz (erro de amostragem, σ conhecido)
 
-> Status: ⏳ aguardando gabarito oficial.
+> Status: ✅ **6/6 corretas no gabarito oficial.**
 
 ## Enunciado (literal)
 **Texto-base:** A nutricionista do restaurante universitário sabe, por anos de controle, que a oscilação típica do peso das porções de arroz servidas é de 18 g. Para avaliar a nova concha da linha de servir, pesou 20 porções sorteadas e obteve um peso médio de 212 g. A nutricionista trabalha com 95% de confiança.
