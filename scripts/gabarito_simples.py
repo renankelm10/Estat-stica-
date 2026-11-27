@@ -59,13 +59,18 @@ L = [
     ("32", "=INT.CONFIANÇA.NORM(0,05;18;80)", "0.00"),
     ("33", "=INT.CONFIANÇA.NORM(0,1;18;20)", "0.00"),
     ("34", "=B29", "0.00"),  # limite inferior 204,11 > 200 → alternativa 6
+    # Q35–Q38: tamanho de amostra, σ = 14 (cadastro completo), e = 2, 95%. B33 = Q35.
+    ("35", "=ABS(INV.NORMP.N(0,025))", "0.00"),
+    ("36", "=ARREDONDAR.PARA.CIMA(B33^2*14^2/2^2;0)", "0"),
+    ("37", "=ARREDONDAR.PARA.CIMA(B33^2*14^2/1^2;0)", "0"),
+    ("38", "=ARREDONDAR.PARA.CIMA(INV.NORMP.N(0,05)^2*14^2/2^2;0)", "0"),
 ]
 
 PT_EN = [  # nomes mais longos primeiro
     ("CONT.VALORES", "COUNTA"), ("CONT.SE", "COUNTIF"), ("SOMA", "SUM"), ("MODO.MULT", "_xlfn.MODE.MULT"),
     ("DESVPAD.A", "_xlfn.STDEV.S"),
     ("DIST.NORM.N", "_xlfn.NORM.DIST"), ("QUARTIL.INC", "_xlfn.QUARTILE.INC"),
-    ("INV.NORM.N", "_xlfn.NORM.INV"), ("INV.NORMP.N", "_xlfn.NORM.S.INV"), ("INT.CONFIANÇA.NORM", "_xlfn.CONFIDENCE.NORM"),
+    ("INV.NORM.N", "_xlfn.NORM.INV"), ("INV.NORMP.N", "_xlfn.NORM.S.INV"), ("INT.CONFIANÇA.NORM", "_xlfn.CONFIDENCE.NORM"), ("ARREDONDAR.PARA.CIMA", "ROUNDUP"),
     ("PADRONIZAR", "STANDARDIZE"), ("CURT", "KURT"), ("MÉDIA", "AVERAGE"), ("SE", "IF"), ("E", "AND"),
 ]
 
