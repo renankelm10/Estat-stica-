@@ -47,6 +47,8 @@
 | “sem histórico”, “amostra-piloto” (só s da amostra) | t de Student, gl = n − 1 | `INV.T.BC(α;gl)`, `INT.CONFIANÇA.T(α;s;n)` |
 | “valor da distribuição adequada que delimita a faixa central” | t (σ desconhecido) ou z (σ conhecido) | `INV.T.BC` / `ABS(INV.NORMP.N(α/2))` |
 | “quantos precisam ser pesados” mantendo s da piloto (σ desconhecido) | iterar n = t²s²/e² (gl = n − 1) até estabilizar | `=ARREDONDAR.PARA.CIMA((INV.T.BC(α;n-1)*s/e)^2;0)` |
+| “x de n aprovaram”, “percentual que aprova” | proporção p = x/n; erro = z·√(pq/n) | `INT.CONFIANÇA.NORM(α;RAIZ(p*q);n)` |
+| “se proteger no pior caso possível” | p = q = 0,5 | `=ARREDONDAR.PARA.CIMA((z/e)^2*0,5*0,5;0)` |
 | “a mais fora do padrão em relação à própria linha/grupo” | maior escore z (cada um com sua média e DP) | `PADRONIZAR` de cada um |
 
 ✅ = validado no gabarito oficial (inclusive as 4 linhas da normal teórica, Q13–Q20).
@@ -164,3 +166,4 @@ Conta com quadrado: agrupar e elevar uma vez só, `=ARREDONDAR.PARA.CIMA((z*σ/e
 | 4 — Arroz, erro de amostragem com σ conhecido (Q29–Q34) | 6/6 ✅ | 1,96 · ±7,89 · 204,11 · ±3,94 · ±6,62 · alternativa 6 |
 | 5 — Estágios, tamanho de amostra (Q35–Q39) | 5/5 ✅ | 1,96 · 189 · 753 · 133 · ±1,74 |
 | 6 — Cookies, t de Student (Q40–Q45) | ⏳ aguardando | 4,47 · 2,9768 · ±3,44 · 37,36 · 63 · alternativa 4 |
+| 7 — Biblioteca, proporção (Q46–Q49) | ⏳ aguardando | ±4,80 p.p. · 60,20 % · 972 · 1.068 |

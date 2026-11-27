@@ -23,7 +23,7 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 | `05 - P2: temas e funções das aulas.md` | Temas da P2 e **funções permitidas** (extraídas das Aulas 09–14) |
 | `questoes/` | Resolução detalhada por bloco de questões |
 | `scripts/gabarito_simples.py` | Recria a aba `Gabarito` (A = `3-`, B = resposta com fórmula `tbPomar[Coluna]`) |
-| `pomar_alunos.xlsx` | Planilha de exemplo + aba `Gabarito` (Q03–Q45) e aba `Cookies` com fórmulas vivas |
+| `pomar_alunos.xlsx` | Planilha de exemplo + aba `Gabarito` (Q03–Q49) e aba `Cookies` com fórmulas vivas |
 
 ## Histórico de validação
 | Questionário | Resultado |
@@ -34,3 +34,4 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 | 4: Arroz / erro de amostragem (Q29–Q34) | ✅ 6/6 |
 | 5: Estágios / tamanho de amostra (Q35–Q39) | ✅ 5/5 |
 | 6: Cookies / t de Student (Q40–Q45) | ⏳ aguardando gabarito |
+| 7: Biblioteca / proporção (Q46–Q49) | ⏳ aguardando gabarito |

@@ -74,6 +74,11 @@ L = [
     # Q44: com t o n depende do próprio t → iteração (Aula 14). 15 → 79 → 62 → 63 → 63 (parou): gl = 62.
     ("44", "=ARREDONDAR.PARA.CIMA((INV.T.BC(0,01;62)*B38/1,5)^2;0)", "0"),
     ("45", "=B42", "0"),  # 63 cookies (com z daria 59) → alternativa 4
+    # Q46–Q49: proporção, p = 247/380 = 0,65, n = 380, 95%. σ da proporção = RAIZ(p*q). B44 = Q46.
+    ("46", "=INT.CONFIANÇA.NORM(0,05;RAIZ(0,65*0,35);380)", "0.00%"),
+    ("47", "=0,65-B44", "0.00%"),
+    ("48", "=ARREDONDAR.PARA.CIMA((ABS(INV.NORMP.N(0,025))/0,03)^2*0,65*0,35;0)", "0"),
+    ("49", "=ARREDONDAR.PARA.CIMA((ABS(INV.NORMP.N(0,025))/0,03)^2*0,5*0,5;0)", "0"),
 ]
 
 # Dados que vêm no enunciado viram uma aba com tabela, para usar tabela[coluna].
@@ -86,7 +91,7 @@ PT_EN = [  # nomes mais longos primeiro
     ("CONT.VALORES", "COUNTA"), ("CONT.SE", "COUNTIF"), ("SOMA", "SUM"), ("MODO.MULT", "_xlfn.MODE.MULT"),
     ("DESVPAD.A", "_xlfn.STDEV.S"),
     ("DIST.NORM.N", "_xlfn.NORM.DIST"), ("QUARTIL.INC", "_xlfn.QUARTILE.INC"),
-    ("INV.NORM.N", "_xlfn.NORM.INV"), ("INV.NORMP.N", "_xlfn.NORM.S.INV"), ("INT.CONFIANÇA.NORM", "_xlfn.CONFIDENCE.NORM"), ("ARREDONDAR.PARA.CIMA", "ROUNDUP"),
+    ("INV.NORM.N", "_xlfn.NORM.INV"), ("INV.NORMP.N", "_xlfn.NORM.S.INV"), ("INT.CONFIANÇA.NORM", "_xlfn.CONFIDENCE.NORM"), ("ARREDONDAR.PARA.CIMA", "ROUNDUP"), ("RAIZ", "SQRT"),
     ("INT.CONFIANÇA.T", "_xlfn.CONFIDENCE.T"), ("INV.T.BC", "_xlfn.T.INV.2T"),
     ("PADRONIZAR", "STANDARDIZE"), ("CURT", "KURT"), ("MÉDIA", "AVERAGE"), ("SE", "IF"), ("E", "AND"),
 ]

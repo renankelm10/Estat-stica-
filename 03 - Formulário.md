@@ -60,6 +60,8 @@
 | menor / maior média compatível | `=média-erro` / `=média+erro` | idem |
 | n para erro máximo e | `=ARREDONDAR.PARA.CIMA((z*σ/e)^2;0)` | iterar até estabilizar: `=ARREDONDAR.PARA.CIMA((INV.T.BC(α;gl)*s/e)^2;0)` |
 | orçamento B, custo c por unidade | n = `B/c` → `=INT.CONFIANÇA.NORM(α;σ;B/c)` | `=INT.CONFIANÇA.T(α;s;B/c)` |
+| proporção: margem de erro | `=INT.CONFIANÇA.NORM(α;RAIZ(p*q);n)` | — |
+| proporção: n para erro e | `=ARREDONDAR.PARA.CIMA((ABS(INV.NORMP.N(α/2))/e)^2*p*q;0)`; pior caso p = q = 0,5 | — |
 | unicaudal (limite) | — | `=INV.T(1-α;gl)` e `=INT.CONFIANÇA.T(2*α;s;n)` |
 
 ## Combinatória e outras distribuições (Aulas 09–12)
