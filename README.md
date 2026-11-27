@@ -29,4 +29,4 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 |---|---|
 | 1: Pomar de laranjas / Massa dos frutos (Q03–Q12) | ✅ 10/10 |
 | 2: Ônibus Intercamp / normal teórica (Q13–Q20) | ✅ 8/8 |
-| 3: Acidez Hamlin / normal inversa × amostra (Q21–Q28) | ⏳ aguardando gabarito |
+| 3: Acidez Hamlin / normal inversa × amostra (Q21–Q28) | ✅ 8/8 |

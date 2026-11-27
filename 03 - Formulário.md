@@ -6,8 +6,10 @@
 2. **Coluna = tabela[coluna]**: `=MÉDIA(tbPomar[Massa (g)])`, nunca `Pomar!H2:H5001`.
 3. Fórmula curta; pode apontar para outra resposta (`B1` = média, `B2` = DP).
 4. Sem `ARRED`: só o formato da célula (% nas probabilidades).
-5. Normal com média/DP do enunciado: números direto, `=DIST.NORM.N(25;32;6;VERDADEIRO)`.
-6. Gerar com `scripts/gabarito_simples.py` e **recalcular no LibreOffice** para gravar os valores
+5. **Questão de múltipla escolha/discursiva: sem texto.** A célula traz só a fórmula do número que justifica
+   a resposta (Q12 `=CURT(...)` → 2,32; Q20 `=PADRONIZAR(31;24;4)` → 1,75; Q28 `=B24` → 12,93 %).
+6. Normal com média/DP do enunciado: números direto, `=DIST.NORM.N(25;32;6;VERDADEIRO)`.
+7. Gerar com `scripts/gabarito_simples.py` e **recalcular no LibreOffice** para gravar os valores
    (senão visualizadores mostram a célula vazia):
    `soffice --headless --calc --convert-to xlsx:"Calc MS Excel 2007 XML" --outdir /tmp/out pomar_alunos.xlsx` e copiar de volta.
 

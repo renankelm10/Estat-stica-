@@ -112,6 +112,7 @@ for k, v in r.items(): print(f"{k:28s} {v}")
 ## 6. Fórmulas Excel pt-BR de referência (separador `;`)
 **Padrão de entrega:** no Excel, só duas colunas: A = `3-`, B = resposta com a fórmula (sem cabeçalho, cores ou auxiliares).
 Coluna sempre como `tabela[coluna]` (ex.: `=MÉDIA(tbPomar[Massa (g)])`); fórmula curta, pode apontar para outra resposta; sem `ARRED`.
+Múltipla escolha/discursiva: **sem texto na célula**, só a fórmula do número que justifica a resposta.
 
 | Medida | Fórmula |
 |---|---|
@@ -146,4 +147,4 @@ Coluna sempre como `tabela[coluna]` (ex.: `=MÉDIA(tbPomar[Massa (g)])`); fórmu
 |---|---|---|
 | 1 — Pomar/Massa | 10/10 ✅ | todas as regras das §2–§3 confirmadas |
 | 2 — Ônibus Intercamp (normal teórica, Q13–Q20) | 8/8 ✅ | μ = 32, σ = 6: 12,17 % · +1,67 · 4,78 % · 58,89 % · 24,75 % · 13,90 % · 14 viagens · Q20 alternativa 1 (z 1,75 × 1,50) |
-| 3 — Acidez Hamlin (histórica N(0,88; 0,12) × amostra, Q21–Q28) | ⏳ aguardando | 0,7262 · −1,2816 · 1,0044 · 0,5709 · 1,2816 · 12,93 % · 0,9807 · alternativa 3 |
+| 3 — Acidez Hamlin (histórica N(0,88; 0,12) × amostra, Q21–Q28) | 8/8 ✅ | 0,7262 · −1,2816 · 1,0044 · 0,5709 · 1,2816 · 12,93 % · 0,9807 · alternativa 3 |

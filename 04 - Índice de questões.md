@@ -31,7 +31,7 @@
 | 27 | mínimo do concentrado com média/DP Hamlin 2026 | 0,9807 % | DESVPAD.A filtrado | idem |
 | 28 | referência ainda serve? | alternativa 3 | reaproveita 23, 26, 27 | idem |
 
-**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ⏳ aguardando gabarito.**
+**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas.**
 
 Excel: aba `Gabarito` básica (A = `3-`, B = resposta com fórmula), gerada por `scripts/gabarito_simples.py`.**
 

@@ -1,6 +1,6 @@
 # Q21–Q28 — Acidez das laranjas Hamlin (normal inversa + comparação com a amostra)
 
-> Status: ⏳ aguardando gabarito oficial.
+> Status: ✅ **8/8 corretas no gabarito oficial.**
 
 ## Enunciado (literal)
 **Texto-base:** A indústria de suco que compra as laranjas Hamlin do pomar experimental classifica as árvores pela acidez do suco (% de ácido cítrico). Pela série histórica da indústria, essa acidez se distribui de forma simétrica, em formato de sino, com média de 0,88% e desvio padrão de 0,12 ponto percentual. A fazenda-escola quer comparar essa referência com as árvores Hamlin avaliadas na safra de 2026, cujos registros estão no arquivo do pomar.
@@ -35,7 +35,7 @@
 | 25 | **1,2816 DP** | `=INV.NORM.P(0,9)` |
 | 26 | **12,93 %** (95 de 735) | `=CONT.SES(tbPomar[Variedade];"Hamlin";tbPomar[Acidez (%)];">="&B21)/CONT.SE(tbPomar[Variedade];"Hamlin")` |
 | 27 | **0,9807 %** | `=INV.NORM.N(0,85;MÉDIASES(tbPomar[Acidez (%)];tbPomar[Variedade];"Hamlin");DESVPAD.A(SE(tbPomar[Variedade]="Hamlin";tbPomar[Acidez (%)])))` (matricial) |
-| 28 | **Alternativa 3** | `=SE(B24<0,15;"Alternativa 3…";"Revisar")` |
+| 28 | **Alternativa 3** | `=B24` → 12,93 % (< 15 %) |
 
 Q28, por que as outras erram: 1 — 12,93 % ≠ 15 %; 2 — DP 2026 = 0,1384 ≠ 0,12; 4 — cai para 0,9807, não sobe (média 2026 = 0,837 < 0,88);
 5 — a normal serve como modelo (0 fica a −7,3 DP); 6 — é menos de 15 %, não mais.

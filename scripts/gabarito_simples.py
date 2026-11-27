@@ -32,7 +32,8 @@ L = [
     ("9", f"=CURT({M})", "0.0000"),
     ("10", f'=CONT.SE({M};"<"&{Q1}-1,5*({Q3}-{Q1}))+CONT.SE({M};">"&{Q3}+1,5*({Q3}-{Q1}))', "0"),
     ("11", f"=({Q3}-{Q1})/B2", "0.0000"),
-    ("12", f'=SE(CURT({M})>2;"Não deve usar a normal (alternativa 5)";"Pode usar a normal")', "General"),
+    # Múltipla escolha / discursiva: só o número que justifica a resposta, sem texto.
+    ("12", f"=CURT({M})", "0.0000"),  # 2,32 > 2 → alternativa 5
     ("13", "=DIST.NORM.N(25;32;6;VERDADEIRO)", "0.00%"),
     ("14", "=PADRONIZAR(42;32;6)", "0.00"),
     ("15", "=1-DIST.NORM.N(42;32;6;VERDADEIRO)", "0.00%"),
@@ -40,7 +41,7 @@ L = [
     ("17", "=DIST.NORM.N(36;32;6;VERDADEIRO)-DIST.NORM.N(32;32;6;VERDADEIRO)", "0.00%"),
     ("18", "=DIST.NORM.N(22;32;6;VERDADEIRO)+1-DIST.NORM.N(40;32;6;VERDADEIRO)", "0.00%"),
     ("19", "=(1-DIST.NORM.N(45;32;6;VERDADEIRO))*900", "0"),
-    ("20", '=SE(PADRONIZAR(31;24;4)>PADRONIZAR(41;32;6);"Alternativa 1: noturna (1,75 DP contra 1,50)";"Diurna")', "General"),
+    ("20", "=PADRONIZAR(31;24;4)", "0.00"),  # 1,75 > 1,50 da diurna → alternativa 1
     # Q21–Q28: acidez Hamlin, referência histórica N(0,88; 0,12). Linha B19 = Q21, B21 = Q23, B24 = Q26, B25 = Q27.
     ("21", "=INV.NORM.N(0,1;0,88;0,12)", "0.0000"),
     ("22", "=PADRONIZAR(B19;0,88;0,12)", "0.0000"),
@@ -49,7 +50,7 @@ L = [
     ("25", "=INV.NORM.P(0,9)", "0.0000"),
     ("26", '=CONT.SES(tbPomar[Variedade];"Hamlin";tbPomar[Acidez (%)];">="&B21)/CONT.SE(tbPomar[Variedade];"Hamlin")', "0.00%"),
     ("27", '{=INV.NORM.N(0,85;MÉDIASES(tbPomar[Acidez (%)];tbPomar[Variedade];"Hamlin");DESVPAD.A(SE(tbPomar[Variedade]="Hamlin";tbPomar[Acidez (%)])))}', "0.0000"),
-    ("28", '=SE(B24<0,15;"Alternativa 3: 12,93% < 15%; acidez mínima cai para 0,9807%";"Revisar")', "General"),
+    ("28", "=B24", "0.00%"),  # 12,93% < 15% → alternativa 3
 ]
 
 PT_EN = [  # nomes mais longos primeiro
