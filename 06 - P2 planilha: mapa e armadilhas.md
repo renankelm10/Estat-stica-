@@ -60,5 +60,7 @@ Se uma conta usar n = 6.250, 6.251 ou 15 valores por amostra, caiu na armadilha.
 2. Código de cada questão na célula “cód.”.
 3. Cada subquestão: fórmula na célula de resposta, com `tabela[coluna]` e só funções das aulas (`05 - P2…`).
 4. Calcular antes em Python lendo **só as tabelas** (openpyxl: ler `ws.tables[...]`.ref) e conferir com o Excel recalculado.
-5. Entregar a versão recalculada (LibreOffice preserva tabelas, proteção e fontes) para os valores aparecerem.
+5. **Não entregar o arquivo salvo pelo LibreOffice** (perde o estilo das tabelas, desbloqueia células, mexe em larguras).
+   Preencher com openpyxl e gravar os resultados com `python scripts/injetar_valores.py entrada.xlsx saida.xlsx`.
+   Depois auditar célula a célula contra o original (valores, formatos, fontes, bloqueio, tabelas, mesclagens).
 6. Não alterar nada fora das células de resposta. Só gravar no arquivo com autorização do usuário.
