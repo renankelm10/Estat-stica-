@@ -39,6 +39,9 @@
 | “os x% menores / maiores”, “abaixo de qual valor / valor mínimo” | normal inversa no percentil x ou 1 − x | `INV.NORM.N(p;μ;σ)` |
 | “faixa central que reúne c%” | limites nos percentis (1 − c)/2 e (1 + c)/2 | `INV.NORM.N` |
 | “partindo da média e subindo, quantos DP para reunir mais x%” | z no percentil 0,5 + x | `INV.NORMP.N(0,5+x)` |
+| “por anos de controle, a oscilação típica é σ” + amostra de n com média x̄ | IC com σ conhecido (z) | `INT.CONFIANÇA.NORM(α;σ;n)` |
+| “margem de erro, para mais ou para menos” | e = z·σ/√n | `INT.CONFIANÇA.NORM` |
+| “menor média compatível com a estimativa” | x̄ − e | `=média-erro` |
 | “a mais fora do padrão em relação à própria linha/grupo” | maior escore z (cada um com sua média e DP) | `PADRONIZAR` de cada um |
 
 ✅ = validado no gabarito oficial (inclusive as 4 linhas da normal teórica, Q13–Q20).
@@ -152,3 +155,4 @@ Múltipla escolha/discursiva: **sem texto na célula**, só a fórmula do númer
 | 1 — Pomar/Massa | 10/10 ✅ | todas as regras das §2–§3 confirmadas |
 | 2 — Ônibus Intercamp (normal teórica, Q13–Q20) | 8/8 ✅ | μ = 32, σ = 6: 12,17 % · +1,67 · 4,78 % · 58,89 % · 24,75 % · 13,90 % · 14 viagens · Q20 alternativa 1 (z 1,75 × 1,50) |
 | 3 — Acidez Hamlin (histórica N(0,88; 0,12) × amostra, Q21–Q28) | 8/8 ✅ | 0,7262 · −1,2816 · 1,0044 · 0,5709 · 1,2816 · 12,93 % · 0,9807 · alternativa 3 |
+| 4 — Arroz, erro de amostragem com σ conhecido (Q29–Q34) | ⏳ aguardando | 1,96 · ±7,89 · 204,11 · ±3,94 · ±6,62 · alternativa 6 |

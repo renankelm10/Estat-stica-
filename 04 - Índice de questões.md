@@ -30,8 +30,14 @@
 | 26 | % Hamlin 2026 ≥ 1,0044 | 12,93 % | filtro Hamlin, ≥ | idem |
 | 27 | mínimo do concentrado com média/DP Hamlin 2026 | 0,9807 % | DESVPAD.A filtrado | idem |
 | 28 | referência ainda serve? | alternativa 3 | reaproveita 23, 26, 27 | idem |
+| 29 | arroz: z da faixa central 95% | 1,96 | `ABS(INV.NORMP.N(α/2))` | `questoes/Q29-Q34 Arroz (erro de amostragem).md` |
+| 30 | margem de erro (σ = 18, n = 20) | ± 7,89 g | σ conhecido → INT.CONFIANÇA.NORM | idem |
+| 31 | menor média compatível | 204,11 g | 212 − erro | idem |
+| 32 | margem com n = 80 | ± 3,94 g | erro ÷ √4 | idem |
+| 33 | margem com 90% | ± 6,62 g | α = 0,10 | idem |
+| 34 | atende a meta de 200 g? | alternativa 6 (204,1 > 200) | interpretação do IC | idem |
 
-**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas.**
+**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ✅ todas corretas. Q29–Q34 ⏳ aguardando gabarito.**
 
 Excel: aba `Gabarito` básica (A = `3-`, B = resposta com fórmula), gerada por `scripts/gabarito_simples.py`.**
 
