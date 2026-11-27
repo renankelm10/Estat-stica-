@@ -62,9 +62,9 @@ L = [
     ("34", "=B29", "0.00"),  # limite inferior 204,11 > 200 → alternativa 6
     # Q35–Q38: tamanho de amostra, σ = 14 (cadastro completo), e = 2, 95%. B33 = Q35.
     ("35", "=ABS(INV.NORMP.N(0,025))", "0.00"),
-    ("36", "=ARREDONDAR.PARA.CIMA(B33^2*14^2/2^2;0)", "0"),
-    ("37", "=ARREDONDAR.PARA.CIMA(B33^2*14^2/1^2;0)", "0"),
-    ("38", "=ARREDONDAR.PARA.CIMA(INV.NORMP.N(0,05)^2*14^2/2^2;0)", "0"),
+    ("36", "=ARREDONDAR.PARA.CIMA((B33*14/2)^2;0)", "0"),
+    ("37", "=ARREDONDAR.PARA.CIMA((B33*14/1)^2;0)", "0"),
+    ("38", "=ARREDONDAR.PARA.CIMA((INV.NORMP.N(0,05)*14/2)^2;0)", "0"),
     ("39", "=INT.CONFIANÇA.NORM(0,05;14;2000/8)", "0.00"),  # n = 250 questionários
     # Q40–Q43: cookies, amostra-piloto (aba Cookies, tabela tbCookies), σ desconhecido → t, 99%. B38 = Q40, B40 = Q42.
     ("40", "=DESVPAD.A(tbCookies[Massa (g)])", "0.00"),

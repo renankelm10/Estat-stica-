@@ -19,9 +19,9 @@
 | Nº | Resposta | Fórmula |
 |---|---|---|
 | 35 | **1,96** DP | `=ABS(INV.NORMP.N(0,025))` |
-| 36 | **189** (188,23) | `=ARREDONDAR.PARA.CIMA(B33^2*14^2/2^2;0)` |
-| 37 | **753** (752,93) | `=ARREDONDAR.PARA.CIMA(B33^2*14^2/1^2;0)` |
-| 38 | **133** (132,57) | `=ARREDONDAR.PARA.CIMA(INV.NORMP.N(0,05)^2*14^2/2^2;0)` |
+| 36 | **189** (188,23) | `=ARREDONDAR.PARA.CIMA((B33*14/2)^2;0)` |
+| 37 | **753** (752,93) | `=ARREDONDAR.PARA.CIMA((B33*14/1)^2;0)` |
+| 38 | **133** (132,57) | `=ARREDONDAR.PARA.CIMA((INV.NORMP.N(0,05)*14/2)^2;0)` |
 | 39 | **± 1,74 min** (1,7354; n = 2000/8 = 250) | `=INT.CONFIANÇA.NORM(0,05;14;2000/8)` |
 
 Com z de tabela (1,96 e 1,645) os resultados são os mesmos.

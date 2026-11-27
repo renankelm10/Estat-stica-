@@ -42,11 +42,11 @@
 | “por anos de controle, a oscilação típica é σ” + amostra de n com média x̄ | IC com σ conhecido (z) | `INT.CONFIANÇA.NORM(α;σ;n)` |
 | “margem de erro, para mais ou para menos” | e = z·σ/√n | `INT.CONFIANÇA.NORM` |
 | “menor média compatível com a estimativa” | x̄ − e | `=média-erro` |
-| “quantos precisam responder”, “erro máximo de e” (σ conhecido) | n = z²·σ²/e², para cima | `=ARREDONDAR.PARA.CIMA(z^2*σ^2/e^2;0)` |
+| “quantos precisam responder”, “erro máximo de e” (σ conhecido) | n = z²·σ²/e², para cima | `=ARREDONDAR.PARA.CIMA((z*σ/e)^2;0)` |
 | “custa R$ c cada, orçamento R$ B, menor erro possível” | n = B/c → erro | `=INT.CONFIANÇA.NORM(α;σ;B/c)` |
 | “sem histórico”, “amostra-piloto” (só s da amostra) | t de Student, gl = n − 1 | `INV.T.BC(α;gl)`, `INT.CONFIANÇA.T(α;s;n)` |
 | “valor da distribuição adequada que delimita a faixa central” | t (σ desconhecido) ou z (σ conhecido) | `INV.T.BC` / `ABS(INV.NORMP.N(α/2))` |
-| “quantos precisam ser pesados” mantendo s da piloto (σ desconhecido) | iterar n = t²s²/e² (gl = n − 1) até estabilizar | `=ARREDONDAR.PARA.CIMA(INV.T.BC(α;n-1)^2*s^2/e^2;0)` |
+| “quantos precisam ser pesados” mantendo s da piloto (σ desconhecido) | iterar n = t²s²/e² (gl = n − 1) até estabilizar | `=ARREDONDAR.PARA.CIMA((INV.T.BC(α;n-1)*s/e)^2;0)` |
 | “a mais fora do padrão em relação à própria linha/grupo” | maior escore z (cada um com sua média e DP) | `PADRONIZAR` de cada um |
 
 ✅ = validado no gabarito oficial (inclusive as 4 linhas da normal teórica, Q13–Q20).
