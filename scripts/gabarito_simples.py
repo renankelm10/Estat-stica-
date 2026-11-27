@@ -72,7 +72,7 @@ L = [
     ("42", "=INT.CONFIANÇA.T(0,01;B38;CONT.VALORES(tbCookies[Massa (g)]))", "0.00"),
     ("43", "=MÉDIA(tbCookies[Massa (g)])+B40", "0.00"),
     # Q44: com t o n depende do próprio t → iteração (Aula 14). 15 → 79 → 62 → 63 → 63 (parou): gl = 62.
-    ("44", "=ARREDONDAR.PARA.CIMA(INV.T.BC(0,01;62)^2*B38^2/1,5^2;0)", "0"),
+    ("44", "=ARREDONDAR.PARA.CIMA((INV.T.BC(0,01;62)*B38/1,5)^2;0)", "0"),
     ("45", "=B42", "0"),  # 63 cookies (com z daria 59) → alternativa 4
 ]
 

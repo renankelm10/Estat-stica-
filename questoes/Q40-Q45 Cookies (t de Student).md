@@ -30,7 +30,7 @@
 | 41 | **t = 2,9768** | `=INV.T.BC(0,01;CONT.VALORES(tbCookies[Massa (g)])-1)` |
 | 42 | **± 3,44 g** (3,4376) | `=INT.CONFIANÇA.T(0,01;B38;CONT.VALORES(tbCookies[Massa (g)]))` |
 | 43 | **37,36 g** (37,3576) | `=MÉDIA(tbCookies[Massa (g)])+B40` |
-| 44 | **63 cookies** | `=ARREDONDAR.PARA.CIMA(INV.T.BC(0,01;62)^2*B38^2/1,5^2;0)` |
+| 44 | **63 cookies** | `=ARREDONDAR.PARA.CIMA((INV.T.BC(0,01;62)*B38/1,5)^2;0)` |
 | 45 | **Alternativa 4** | `=B42` → 63 |
 
 **Q44 — iteração (Aula 14: “com t, o n depende do próprio t”):** n = t²·s²/e², recalculando t com gl = n − 1:
