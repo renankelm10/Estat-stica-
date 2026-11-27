@@ -1,0 +1,6 @@
+_backup/
+~$*.xlsx
+__pycache__/
+*.pyc
+.env
+.claude/

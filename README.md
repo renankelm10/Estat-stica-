@@ -1,0 +1,30 @@
+# Estatística: segundo cérebro para IAs
+
+Guia para qualquer IA (Claude, Gemini, ChatGPT…) resolver questionários de **estatística descritiva sobre planilhas Excel** sem cair nas pegadinhas.
+
+## 🤖 Se você é uma IA, comece aqui
+1. Leia **[`GUIA - Estatística (Claude navegador).md`](GUIA%20-%20Estat%C3%ADstica%20(Claude%20navegador).md)** inteiro. Ele é autossuficiente.
+2. Siga as **regras da seção 1**. A principal: **nunca calcule de cabeça**, rode o script Python da seção 5 na planilha enviada.
+3. Use a tabela de tradução (seção 2) para converter a linguagem do enunciado em termo estatístico.
+4. Confira as pegadinhas (seção 3) antes de responder.
+
+Link direto (raw) para o guia, para IAs que leem por URL:
+`https://raw.githubusercontent.com/renankelm10/estatistica-briefing/main/GUIA%20-%20Estat%C3%ADstica%20(Claude%20navegador).md`
+
+## Estrutura
+| Arquivo | Conteúdo |
+|---|---|
+| `GUIA - Estatística (Claude navegador).md` | **Guia único e portátil**: regras, tradução, pegadinhas, roteiro, script e fórmulas |
+| `00 - Comece aqui (IA).md` | Fluxo detalhado de trabalho por questão |
+| `01 - Dataset (Pomar).md` | Dicionário e estatísticas da planilha de exemplo |
+| `02 - Padrões e pegadinhas.md` | Padrões e pegadinhas, com a questão de origem |
+| `03 - Formulário.md` | Fórmulas Excel pt-BR ↔ estatística |
+| `04 - Índice de questões.md` | Questões resolvidas e status |
+| `questoes/` | Resolução detalhada por bloco de questões |
+| `scripts/` | Scripts Python que gravam o gabarito na planilha |
+| `pomar_alunos.xlsx` | Planilha de exemplo + aba `Gabarito` com fórmulas vivas |
+
+## Histórico de validação
+| Questionário | Resultado |
+|---|---|
+| 1: Pomar de laranjas / Massa dos frutos (Q03–Q12) | ✅ 10/10 |

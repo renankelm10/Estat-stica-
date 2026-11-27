@@ -1,0 +1,42 @@
+# 02 — Padrões e pegadinhas
+
+> Atualizado a cada questão. Cada item cita a questão onde apareceu (ex.: `[Q03]`).
+> Antes de responder uma questão nova, varra esta lista inteira.
+
+## A. Pegadinhas previstas (antes da 1ª questão, ainda a confirmar)
+- [ ] Desvio padrão/variância **amostral (n−1)** × **populacional (n)**: os dados são amostra → `DESVPAD.A`.
+- [ ] `QUARTIL.INC` × `QUARTIL.EXC` (e `PERCENTIL.INC` × `.EXC`) dão resultados diferentes.
+- [ ] “Mais de” (>) × “pelo menos / no mínimo” (≥) × “até” (≤).
+- [ ] Média simples × média **ponderada** (ex.: massa média de fruto ponderada pelo nº de frutos).
+- [ ] Percentual do total × percentual dentro de uma variedade.
+- [ ] Unidades: Tronco em cm; Massa em g por fruto; % em pontos percentuais.
+- [ ] Filtro de mês/data: intervalos fechados ou abertos (“de março a maio” inclui maio inteiro).
+- [ ] Arredondar apenas no resultado final, nas casas pedidas.
+- [ ] “Pera” é variedade de laranja.
+
+## B. Padrões confirmados nas respostas
+- **Blocos por variável** [Q03–Q11]: uma variável (Massa) passa por um roteiro fixo:
+  média → DP → moda → % em ±1 DP → contagem em faixa → esperado pela normal → curtose → outliers do box plot → IQR/DP.
+  Quando chegar outra variável, esperar o **mesmo roteiro** e reaproveitar as fórmulas de `questoes/Q03-Q11 Massa (g).md` trocando a coluna.
+- **Linguagem leiga no lugar do termo técnico** [Q03–Q11]: “oscilação típica” = DP; “maior frequência” = moda;
+  “achatamento/concentração no pico” = curtose; “50% centrais” = IQR; “curva em sino” = normal. Tabela completa na nota do bloco.
+- **Comparação observado × teórico** [Q07 × Q08]: a mesma faixa é contada nos dados e depois estimada pela normal.
+
+- **Questão de síntese com alternativas** [Q12]: depois das contas, vem uma questão de múltipla escolha que **reutiliza** os resultados anteriores (curtose Q09, IQR/σ Q11, outliers Q10, média/mediana/moda Q03/Q05) para decidir se “pode usar a curva normal” pelo critério de **George & Mallery** (assimetria e curtose entre −2 e +2).
+  As alternativas erradas trocam: o sinal da curtose (“achatada, abaixo de −2”), culpam a assimetria (que está ok), dizem que média = mediana = moda, ou inventam “mais de 5% fora do box plot”. **Conferir cada número citado em cada alternativa.**
+
+> ✅ **Resultado oficial do 1º questionário: Q03–Q12 TODAS CORRETAS** usando as respostas principais
+> (DESVPAD.A, MODO.ÚNICO, ≤ inclusivo, ≥/<, normal com s amostral arredondada para inteiro, CURT em excesso,
+> outliers com QUARTIL.INC e 1,5·IQR, razão IQR/s, George & Mallery ±2). As linhas alternativas (x.1, x.2) NÃO foram necessárias.
+
+## C. Pegadinhas confirmadas (✅ = validada pelo gabarito oficial)
+- **“Lembrando que é uma amostra”** [Q04] → `DESVPAD.A` (n−1). Na Massa, A e P só diferem na 4ª casa (20,7426 × 20,7405).
+- **“no máximo 1 DP (inclusivo), para mais ou para menos”** [Q06] → `ABS(x−média) <= s` (≤, não <).
+- **“pelo menos X e menos de Y”** [Q07, Q08] → `>= X` e `< Y`.
+- **Curtose** [Q09]: o Excel `CURT` dá curtose **em excesso** (normal = 0). Se as alternativas tiverem um valor ≈ 3 a mais, é a outra definição.
+- **Outliers** [Q10]: regra 1,5·IQR com `QUARTIL.INC`. Na Massa, INC = EXC (mesmo resultado); conferir nas outras variáveis, porque pode mudar.
+- **“IRQ / símbolo”** [Q11] = IQR dividido pelo DP amostral (o símbolo é σ ou s), não só o IQR.
+
+## D. Estilo do professor / das alternativas
+- As questões parecem ser de resposta numérica aberta (sem alternativas nos enunciados enviados até Q11).
+- A numeração começou em 3: Q01–Q02 não foram enviadas.
