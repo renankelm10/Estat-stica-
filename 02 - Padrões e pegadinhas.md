@@ -35,7 +35,7 @@
 
 - **Comparar grupos com média/DP diferentes** [Q20]: usar o escore z de cada um na própria distribuição; maior z = mais fora do padrão = menor chance de superar. As alternativas erradas trocam rótulos e porcentagens entre os grupos. ✅
 
-- **Normal inversa** [Q21–Q25]: dada a % do grupo, achar o valor (`INV.NORM.N`) ou o z (`INV.NORM.P`).
+- **Normal inversa** [Q21–Q25]: dada a % do grupo, achar o valor (`INV.NORM.N`) ou o z (`INV.NORMP.N`).
   “x% menores” → p = x; “x% maiores” → p = 1 − x; “faixa central com c%” → p = (1 − c)/2 no limite inferior;
   “partindo da média, reunir mais x%” → p = 0,5 + x. ✅
 - **Referência histórica × amostra** [Q26–Q28]: aplicar o limite histórico aos dados reais filtrados (% observado)

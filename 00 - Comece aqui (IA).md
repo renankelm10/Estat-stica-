@@ -14,7 +14,8 @@ Seu objetivo é acertar a resposta **e** deixar registrada a fórmula que leva a
 2. `01 - Dataset (Pomar).md`: o que é cada coluna, números de referência e armadilhas do próprio dado.
 3. `02 - Padrões e pegadinhas.md`: padrões de enunciado/resposta já identificados. **É o arquivo mais importante.**
 4. `03 - Formulário.md`: fórmulas Excel/estatísticas que já funcionaram.
-5. `04 - Índice de questões.md`: lista de todas as questões resolvidas, com link para `questoes/Qxx.md`.
+5. `05 - P2: temas e funções das aulas.md`: **só use funções desta lista**.
+6. `04 - Índice de questões.md`: lista de todas as questões resolvidas, com link para `questoes/Qxx.md`.
 
 ## Fluxo para cada questão nova
 1. **Transcrever** o enunciado literalmente (incluindo alternativas, unidades e casas decimais pedidas).

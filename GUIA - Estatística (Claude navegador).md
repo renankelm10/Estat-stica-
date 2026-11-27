@@ -38,7 +38,7 @@
 | “em quantas das n viagens/casos” | esperado = n × P → inteiro | `=n*P` |
 | “os x% menores / maiores”, “abaixo de qual valor / valor mínimo” | normal inversa no percentil x ou 1 − x | `INV.NORM.N(p;μ;σ)` |
 | “faixa central que reúne c%” | limites nos percentis (1 − c)/2 e (1 + c)/2 | `INV.NORM.N` |
-| “partindo da média e subindo, quantos DP para reunir mais x%” | z no percentil 0,5 + x | `INV.NORM.P(0,5+x)` |
+| “partindo da média e subindo, quantos DP para reunir mais x%” | z no percentil 0,5 + x | `INV.NORMP.N(0,5+x)` |
 | “a mais fora do padrão em relação à própria linha/grupo” | maior escore z (cada um com sua média e DP) | `PADRONIZAR` de cada um |
 
 ✅ = validado no gabarito oficial (inclusive as 4 linhas da normal teórica, Q13–Q20).
@@ -110,6 +110,10 @@ for k, v in r.items(): print(f"{k:28s} {v}")
 ```
 
 ## 6. Fórmulas Excel pt-BR de referência (separador `;`)
+**Use só funções vistas nas aulas** (ver `05 - P2: temas e funções das aulas.md`): ex. `MODO.MULT` (não MODO.ÚNICO),
+`CONT.SE`/`CONT.VALORES` (não CONT.SES/CONT.NÚM), `INV.NORMP.N`, `DISTR.BINOM`, `DIST.POISSON`, `DISTR.EXPON`,
+`FATORIAL`, `PERMUT`, `PERMUTAS`, `COMBIN`, `COMBINA`, `MULTINOMIAL`, `INT.CONFIANÇA.NORM`/`.T`, `INV.T.BC`.
+
 **Padrão de entrega:** no Excel, só duas colunas: A = `3-`, B = resposta com a fórmula (sem cabeçalho, cores ou auxiliares).
 Coluna sempre como `tabela[coluna]` (ex.: `=MÉDIA(tbPomar[Massa (g)])`); fórmula curta, pode apontar para outra resposta; sem `ARRED`.
 Múltipla escolha/discursiva: **sem texto na célula**, só a fórmula do número que justifica a resposta.

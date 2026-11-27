@@ -5,6 +5,7 @@
     4-       ...
 
 Sem cabeçalho, cores ou linhas auxiliares. Colunas sempre como tbPomar[Coluna].
+Só funções que aparecem nas aulas (lista em "03 - Formulário.md").
 As fórmulas são escritas em pt-BR aqui e traduzidas para a forma interna do Excel.
 Depois de rodar, recalcule com o LibreOffice para gravar os valores (ver README).
 
@@ -25,10 +26,10 @@ Q3 = f"QUARTIL.INC({M};3)"
 L = [
     ("3", f"=MÉDIA({M})", "0.00"),
     ("4", f"=DESVPAD.A({M})", "0.00"),
-    ("5", f"=MODO.ÚNICO({M})", "0.0"),
-    ("6", f'=CONT.SES({M};">="&B1-B2;{M};"<="&B1+B2)/CONT.NÚM({M})', "0.00%"),
-    ("7", f'=CONT.SES({M};">=190";{M};"<210")', "0"),
-    ("8", f"=(DIST.NORM.N(210;B1;B2;VERDADEIRO)-DIST.NORM.N(190;B1;B2;VERDADEIRO))*CONT.NÚM({M})", "0"),
+    ("5", f"=MODO.MULT({M})", "0.0"),
+    ("6", f'=(CONT.SE({M};">="&B1-B2)-CONT.SE({M};">"&B1+B2))/CONT.VALORES({M})', "0.00%"),
+    ("7", f'=CONT.SE({M};">=190")-CONT.SE({M};">=210")', "0"),
+    ("8", f"=(DIST.NORM.N(210;B1;B2;VERDADEIRO)-DIST.NORM.N(190;B1;B2;VERDADEIRO))*CONT.VALORES({M})", "0"),
     ("9", f"=CURT({M})", "0.0000"),
     ("10", f'=CONT.SE({M};"<"&{Q1}-1,5*({Q3}-{Q1}))+CONT.SE({M};">"&{Q3}+1,5*({Q3}-{Q1}))', "0"),
     ("11", f"=({Q3}-{Q1})/B2", "0.0000"),
@@ -47,17 +48,17 @@ L = [
     ("22", "=PADRONIZAR(B19;0,88;0,12)", "0.0000"),
     ("23", "=INV.NORM.N(0,85;0,88;0,12)", "0.0000"),
     ("24", "=INV.NORM.N(0,005;0,88;0,12)", "0.0000"),
-    ("25", "=INV.NORM.P(0,9)", "0.0000"),
-    ("26", '=CONT.SES(tbPomar[Variedade];"Hamlin";tbPomar[Acidez (%)];">="&B21)/CONT.SE(tbPomar[Variedade];"Hamlin")', "0.00%"),
-    ("27", '{=INV.NORM.N(0,85;MÉDIASES(tbPomar[Acidez (%)];tbPomar[Variedade];"Hamlin");DESVPAD.A(SE(tbPomar[Variedade]="Hamlin";tbPomar[Acidez (%)])))}', "0.0000"),
+    ("25", "=INV.NORMP.N(0,9)", "0.0000"),
+    ("26", '{=SOMA((tbPomar[Variedade]="Hamlin")*(tbPomar[Acidez (%)]>=B21))/CONT.SE(tbPomar[Variedade];"Hamlin")}', "0.00%"),
+    ("27", '{=INV.NORM.N(0,85;MÉDIA(SE(tbPomar[Variedade]="Hamlin";tbPomar[Acidez (%)]));DESVPAD.A(SE(tbPomar[Variedade]="Hamlin";tbPomar[Acidez (%)])))}', "0.0000"),
     ("28", "=B24", "0.00%"),  # 12,93% < 15% → alternativa 3
 ]
 
 PT_EN = [  # nomes mais longos primeiro
-    ("CONT.SES", "COUNTIFS"), ("CONT.SE", "COUNTIF"), ("CONT.NÚM", "COUNT"),
-    ("DESVPAD.A", "_xlfn.STDEV.S"), ("MODO.ÚNICO", "_xlfn.MODE.SNGL"),
+    ("CONT.VALORES", "COUNTA"), ("CONT.SE", "COUNTIF"), ("SOMA", "SUM"), ("MODO.MULT", "_xlfn.MODE.MULT"),
+    ("DESVPAD.A", "_xlfn.STDEV.S"),
     ("DIST.NORM.N", "_xlfn.NORM.DIST"), ("QUARTIL.INC", "_xlfn.QUARTILE.INC"),
-    ("INV.NORM.N", "_xlfn.NORM.INV"), ("INV.NORM.P", "_xlfn.NORM.S.INV"), ("MÉDIASES", "AVERAGEIFS"),
+    ("INV.NORM.N", "_xlfn.NORM.INV"), ("INV.NORMP.N", "_xlfn.NORM.S.INV"),
     ("PADRONIZAR", "STANDARDIZE"), ("CURT", "KURT"), ("MÉDIA", "AVERAGE"), ("SE", "IF"), ("E", "AND"),
 ]
 

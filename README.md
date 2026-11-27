@@ -20,6 +20,7 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 | `02 - Padrões e pegadinhas.md` | Padrões e pegadinhas, com a questão de origem |
 | `03 - Formulário.md` | Fórmulas Excel pt-BR ↔ estatística |
 | `04 - Índice de questões.md` | Questões resolvidas e status |
+| `05 - P2: temas e funções das aulas.md` | Temas da P2 e **funções permitidas** (extraídas das Aulas 09–14) |
 | `questoes/` | Resolução detalhada por bloco de questões |
 | `scripts/gabarito_simples.py` | Recria a aba `Gabarito` (A = `3-`, B = resposta com fórmula `tbPomar[Coluna]`) |
 | `pomar_alunos.xlsx` | Planilha de exemplo + aba `Gabarito` (Q03–Q28) com fórmulas vivas |

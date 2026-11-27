@@ -32,9 +32,9 @@
 | 22 | **−1,2816 DP (abaixo da média)** | `=PADRONIZAR(B19;0,88;0,12)` |
 | 23 | **1,0044 %** | `=INV.NORM.N(0,85;0,88;0,12)` |
 | 24 | **0,5709 %** (faixa 0,5709 a 1,1891) | `=INV.NORM.N(0,005;0,88;0,12)` |
-| 25 | **1,2816 DP** | `=INV.NORM.P(0,9)` |
-| 26 | **12,93 %** (95 de 735) | `=CONT.SES(tbPomar[Variedade];"Hamlin";tbPomar[Acidez (%)];">="&B21)/CONT.SE(tbPomar[Variedade];"Hamlin")` |
-| 27 | **0,9807 %** | `=INV.NORM.N(0,85;MÉDIASES(tbPomar[Acidez (%)];tbPomar[Variedade];"Hamlin");DESVPAD.A(SE(tbPomar[Variedade]="Hamlin";tbPomar[Acidez (%)])))` (matricial) |
+| 25 | **1,2816 DP** | `=INV.NORMP.N(0,9)` |
+| 26 | **12,93 %** (95 de 735) | `{=SOMA((tbPomar[Variedade]="Hamlin")*(tbPomar[Acidez (%)]>=B21))/CONT.SE(tbPomar[Variedade];"Hamlin")}` |
+| 27 | **0,9807 %** | `=INV.NORM.N(0,85;MÉDIA(SE(tbPomar[Variedade]="Hamlin";tbPomar[Acidez (%)]));DESVPAD.A(SE(tbPomar[Variedade]="Hamlin";tbPomar[Acidez (%)])))` (matricial) |
 | 28 | **Alternativa 3** | `=B24` → 12,93 % (< 15 %) |
 
 Q28, por que as outras erram: 1 — 12,93 % ≠ 15 %; 2 — DP 2026 = 0,1384 ≠ 0,12; 4 — cai para 0,9807, não sobe (média 2026 = 0,837 < 0,88);
@@ -43,7 +43,7 @@ Q28, por que as outras erram: 1 — 12,93 % ≠ 15 %; 2 — DP 2026 = 0,1384 ≠
 ## Pegadinhas / padrões
 - **“10% menores”** → percentil 0,10; **“15% maiores”** → percentil 0,85 (= 1 − 0,15).
 - **“faixa central com 99%”** → sobra 1 % dividido nas duas caudas → limite inferior no percentil 0,005.
-- **“partindo da média, reunir mais 40%”** → 0,5 + 0,4 = 0,9 → z = INV.NORM.P(0,9) = 1,2816.
+- **“partindo da média, reunir mais 40%”** → 0,5 + 0,4 = 0,9 → z = INV.NORMP.N(0,9) = 1,2816.
 - **22** pede sentido: negativo (abaixo da média).
 - **26** “atingiu ou superou” → `>=`; denominador = só as Hamlin.
 - **27** “oscilação típica da própria amostra” → DESVPAD.A filtrado por Hamlin.
