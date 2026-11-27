@@ -21,11 +21,11 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 | `03 - Formulário.md` | Fórmulas Excel pt-BR ↔ estatística |
 | `04 - Índice de questões.md` | Questões resolvidas e status |
 | `questoes/` | Resolução detalhada por bloco de questões |
-| `scripts/` | Scripts Python que gravam o gabarito na planilha |
-| `pomar_alunos.xlsx` | Planilha de exemplo + aba `Gabarito` com fórmulas vivas |
+| `scripts/gabarito_simples.py` | Recria a aba `Gabarito` com fórmulas simples (`tbPomar[Coluna]`) |
+| `pomar_alunos.xlsx` | Planilha de exemplo + aba `Gabarito` (Q03–Q20) com fórmulas vivas |
 
 ## Histórico de validação
 | Questionário | Resultado |
 |---|---|
 | 1: Pomar de laranjas / Massa dos frutos (Q03–Q12) | ✅ 10/10 |
-| 2: Ônibus Intercamp / normal teórica (Q13–Q19) | ⏳ aguardando gabarito |
+| 2: Ônibus Intercamp / normal teórica (Q13–Q20) | ✅ 8/8 |

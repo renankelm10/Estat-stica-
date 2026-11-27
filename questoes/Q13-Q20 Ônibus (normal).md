@@ -1,7 +1,7 @@
-# Q13–Q19 — Ônibus Intercamp (distribuição normal teórica)
+# Q13–Q20 — Ônibus Intercamp (distribuição normal teórica)
 
 > Bloco **sem planilha**: o enunciado dá a média e o desvio-padrão de uma normal e pede probabilidades.
-> Status: ⏳ aguardando gabarito oficial.
+> Status: ✅ **8/8 corretas no gabarito oficial** (Q13–Q20).
 
 ## Enunciado (literal)
 O ônibus da Intercamp leva os alunos do campus central ao campus de saúde. O tempo de viagem se distribui de forma simétrica em torno da média, em formato de sino, com média de 32 min e desvio-padrão de 6 minutos.
@@ -13,6 +13,14 @@ O ônibus da Intercamp leva os alunos do campus central ao campus de saúde. O t
 17. Qual o percentual de viagens tem duração entre a média de 36 minutos? *(provável “entre a média **e** 36 minutos”)*
 18. Viagens com menos de 22 minutos indicam excesso de velocidade, e viagens com mais de 40 minutos geram atraso na primeira aula. Qual a chance de uma viagem cair em uma dessas duas situações?
 19. No mês o ônibus faz 900 viagens. Em quantas delas a viagem deve durar 45 minutos ou mais, o que obriga a empresa a pagar multa contratual?
+
+20. *(3 pontos)* A linha noturna faz o mesmo trajeto com tempo no mesmo formato, média de 24 minutos e desvio padrão de 4 minutos. Uma viagem diurna durou 41 minutos e uma viagem noturna durou 31 minutos. A prefeitura do campus vai investigar a viagem mais fora do padrão em relação à própria linha. Qual afirmação está correta?
+    1. A viagem noturna: fica 1,75 desvio padrão acima da média da própria linha, contra 1,50 da viagem diurna.
+    2. Não é possível comparar, porque as duas linhas têm médias e desvios diferentes.
+    3. Empate: as duas viagens ficaram acima da média da própria linha, e isso basta para a comparação.
+    4. A viagem noturna: a chance de superar esse valor é de 6,681%, maior que a de superar o valor da viagem diurna.
+    5. A viagem diurna: a chance de superar esse valor (6,681%) é menor que a de superar o valor da viagem noturna (4,006%).
+    6. A viagem diurna: fica 1,75 desvio padrão acima da média da própria linha, contra 1,50 da viagem noturna.
 
 ## Interpretação
 - X ~ Normal(μ = 32, σ = 6). Parâmetros dados → **não** há amostra a calcular; usar 6 diretamente.
@@ -32,6 +40,12 @@ O ônibus da Intercamp leva os alunos do campus central ao campus de saúde. O t
 | 18 | P(X < 22) + P(X > 40) | −1,67 / +1,33 | **13,90 %** (4,78 % + 9,12 %) | 13,93 % | `=DIST.NORM.N(22;32;6;VERDADEIRO)+1-DIST.NORM.N(40;32;6;VERDADEIRO)` |
 | 19 | 900 · P(X ≥ 45) | +2,17 | **≈ 14 viagens** (13,62; P = 1,513 %) | 13,5 | `=900*(1-DIST.NORM.N(45;32;6;VERDADEIRO))` |
 
+
+**Q20 → alternativa 1** ✅. z diurna = (41−32)/6 = 1,50 (P > = 6,681 %); z noturna = (31−24)/4 = 1,75 (P > = 4,006 %).
+Mais fora do padrão = maior |z| = menor chance. Por que as outras erram: 2 — o z serve justamente para comparar;
+3 — “acima da média” não mede o quanto; 4 — 6,681 % é da diurna e é maior; 5 — porcentagens certas, conclusão invertida;
+6 — troca os z. Excel: `=PADRONIZAR(41;32;6)` e `=PADRONIZAR(31;24;4)`.
+
 Conferência Python:
 ```python
 from scipy.stats import norm
@@ -44,4 +58,6 @@ F(25); (42-32)/6; 1-F(42); F(38)-F(28); F(36)-F(32); F(22)+1-F(40); 900*(1-F(45)
 - **17** tem erro de digitação no enunciado; resposta principal = entre a média e 36 (24,75 %); alternativa 17.1 = 28 a 36 (49,50 %).
 - **18** eventos mutuamente exclusivos → **soma** das caudas; caudas assimétricas em z (−1,67 e +1,33), não dá para dobrar uma.
 - **19** contagem esperada = P × n → arredondar para inteiro (13,6 → 14), mesma regra da Q08.
+- **20** comparação entre grupos diferentes = escore z de cada um na própria distribuição. Alternativas erradas trocam rótulos/porcentagens.
+- Respostas confirmadas usam z exato (software); a tabela z não foi necessária.
 - Software (z exato) × tabela (z com 2 casas) mudam a 2ª casa do %: escolher a alternativa mais próxima.

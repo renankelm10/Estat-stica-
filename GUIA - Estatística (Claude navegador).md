@@ -36,8 +36,9 @@
 | “a quantos desvios-padrão, e em que sentido” | z = (x − μ)/σ, com sinal (acima/abaixo) | `PADRONIZAR(x;μ;σ)` |
 | “chance de cair em uma dessas duas situações” (abaixo de a **ou** acima de b) | soma das duas caudas | `DIST.NORM.N(a;…)+1-DIST.NORM.N(b;…)` |
 | “em quantas das n viagens/casos” | esperado = n × P → inteiro | `=n*P` |
+| “a mais fora do padrão em relação à própria linha/grupo” | maior escore z (cada um com sua média e DP) | `PADRONIZAR` de cada um |
 
-✅ = validado no gabarito oficial (as 4 linhas da normal teórica, Q13–Q19, ainda aguardam gabarito).
+✅ = validado no gabarito oficial (inclusive as 4 linhas da normal teórica, Q13–Q20).
 
 ## 3. Pegadinhas confirmadas ✅
 - **Amostra → n−1.** Use `DESVPAD.A`, salvo se disser “população”.
@@ -106,6 +107,9 @@ for k, v in r.items(): print(f"{k:28s} {v}")
 ```
 
 ## 6. Fórmulas Excel pt-BR de referência (separador `;`)
+**Padrão de escrita:** coluna sempre como `tabela[coluna]` (ex.: `=MÉDIA(tbPomar[Massa (g)])`); fórmulas curtas,
+quebrando contas grandes em células auxiliares (Q1, Q3, IQR, limites) e apontando para elas; sem `ARRED`.
+
 | Medida | Fórmula |
 |---|---|
 | média / mediana | `=MÉDIA(x)` / `=MED(x)` |
@@ -138,4 +142,4 @@ for k, v in r.items(): print(f"{k:28s} {v}")
 | Questionário | Resultado | Lições novas |
 |---|---|---|
 | 1 — Pomar/Massa | 10/10 ✅ | todas as regras das §2–§3 confirmadas |
-| 2 — Ônibus Intercamp (normal teórica, Q13–Q19) | ⏳ aguardando | μ = 32, σ = 6: 12,17 % · +1,67 · 4,78 % · 58,89 % · 24,75 % · 13,90 % · 14 viagens |
+| 2 — Ônibus Intercamp (normal teórica, Q13–Q20) | 8/8 ✅ | μ = 32, σ = 6: 12,17 % · +1,67 · 4,78 % · 58,89 % · 24,75 % · 13,90 % · 14 viagens · Q20 alternativa 1 (z 1,75 × 1,50) |

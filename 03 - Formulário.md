@@ -1,5 +1,14 @@
 # 03 — Formulário (Excel pt-BR ↔ estatística)
 
+## ✍️ Padrão de escrita das fórmulas (pedido do usuário)
+1. **Coluna = tabela[coluna]**: `=MÉDIA(tbPomar[Massa (g)])`, nunca `Pomar!H2:H5001`.
+2. **Fórmulas curtas**: uma função por fórmula sempre que possível. Conta grande vira linhas auxiliares
+   (Q1, Q3, IQR, limites…) e a fórmula seguinte aponta para a célula (`=C15/C5`).
+3. Preferir `CONT.SES` com limites em células a `SOMARPRODUTO(--(ABS(...)))`.
+4. Sem `ARRED`: arredondar pelo formato da célula.
+5. Normal com média/DP dados no enunciado: números direto na fórmula, `=DIST.NORM.N(25;32;6;VERDADEIRO)`.
+6. A aba `Gabarito` é gerada por `scripts/gabarito_simples.py` (fórmulas escritas em pt-BR, o script traduz).
+
 > Referência rápida. Intervalos usam a tabela `tbPomar` ou o intervalo fixo da aba `Pomar` (linhas 2 a 5001).
 > Separador de argumentos no Excel pt-BR: `;`.
 
@@ -80,6 +89,9 @@ Troque `H` pela coluna da variável (intervalo `Pomar!$H$2:$H$5001`).
 | Q10 outliers | `=SOMARPRODUTO((H<Q1-1,5*(Q3-Q1))+(H>Q3+1,5*(Q3-Q1)))` |
 | Q11 IQR/DP | `=(QUARTIL.INC(H;3)-QUARTIL.INC(H;1))/DESVPAD.A(H)` |
 
+> Versão simples usada na aba Gabarito (com `M = tbPomar[Massa (g)]` e células auxiliares):
+> Q6 `=CONT.SES(M;">="&C7;M;"<="&C8)/C3` · Q8 `=C10*C3` · Q10 `=CONT.SE(M;"<"&C17)+CONT.SE(M;">"&C18)` · Q11 `=C16/C5`.
+
 ## Normal teórica (μ e σ dados no enunciado) [Q13–Q19]
 | Pedido | Excel pt-BR |
 |---|---|
@@ -90,5 +102,6 @@ Troque `H` pela coluna da variável (intervalo `Pomar!$H$2:$H$5001`).
 | escore z | `=PADRONIZAR(x;μ;σ)` |
 | esperado em n casos | `=n*P` → arredondar para inteiro |
 | valor para uma probabilidade | `=INV.NORM.N(p;μ;σ)` |
+| comparar dois grupos [Q20] | `=PADRONIZAR(x1;μ1;σ1)` × `=PADRONIZAR(x2;μ2;σ2)` → maior z = mais fora do padrão |
 
 > Ao gravar via openpyxl, as funções novas precisam do prefixo `_xlfn.` (`_xlfn.STDEV.S`, `_xlfn.MODE.SNGL`, `_xlfn.NORM.DIST`, `_xlfn.QUARTILE.INC`). Sem ele, o Excel mostra `#NOME?`.

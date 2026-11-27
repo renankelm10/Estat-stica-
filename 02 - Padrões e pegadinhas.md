@@ -31,7 +31,9 @@
 
 - **Normal teórica sem planilha** [Q13–Q19]: o enunciado dá μ e σ (“simétrica, em formato de sino”) e pede
   probabilidades: ≤ x, > x, entre a e b, z-score com sentido, soma de duas caudas e contagem esperada (P × n).
-  Não há amostra: usar o σ dado. Software e tabela z (2 casas) diferem na 2ª casa do %. ⏳ aguardando gabarito.
+  Não há amostra: usar o σ dado. Software e tabela z (2 casas) diferem na 2ª casa do %. ✅ 8/8.
+
+- **Comparar grupos com média/DP diferentes** [Q20]: usar o escore z de cada um na própria distribuição; maior z = mais fora do padrão = menor chance de superar. As alternativas erradas trocam rótulos e porcentagens entre os grupos. ✅
 
 ## C. Pegadinhas confirmadas (✅ = validada pelo gabarito oficial)
 - **“Lembrando que é uma amostra”** [Q04] → `DESVPAD.A` (n−1). Na Massa, A e P só diferem na 4ª casa (20,7426 × 20,7405).
@@ -41,9 +43,9 @@
 - **Outliers** [Q10]: regra 1,5·IQR com `QUARTIL.INC`. Na Massa, INC = EXC (mesmo resultado); conferir nas outras variáveis, porque pode mudar.
 - **“IRQ / símbolo”** [Q11] = IQR dividido pelo DP amostral (o símbolo é σ ou s), não só o IQR.
 
-- **z-score com sentido** [Q14]: “a quantos DP e em que sentido” → valor + sinal (acima/abaixo). ⏳
-- **Duas situações excludentes** [Q18]: “cair em uma dessas duas” → somar as caudas (limites com z diferentes). ⏳
-- **Enunciado com erro de digitação** [Q17]: “entre a média de 36” → ler “entre a média e 36”; registrar a alternativa. ⏳
+- **z-score com sentido** [Q14]: “a quantos DP e em que sentido” → valor + sinal (acima/abaixo). ✅
+- **Duas situações excludentes** [Q18]: “cair em uma dessas duas” → somar as caudas (limites com z diferentes). ✅
+- **Enunciado com erro de digitação** [Q17]: “entre a média de 36” → ler “entre a média e 36”; registrar a alternativa. ✅
 
 ## D. Estilo do professor / das alternativas
 - As questões parecem ser de resposta numérica aberta (sem alternativas nos enunciados enviados até Q11).
