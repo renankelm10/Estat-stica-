@@ -21,7 +21,7 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 | `03 - Formulário.md` | Fórmulas Excel pt-BR ↔ estatística |
 | `04 - Índice de questões.md` | Questões resolvidas e status |
 | `questoes/` | Resolução detalhada por bloco de questões |
-| `scripts/gabarito_simples.py` | Recria a aba `Gabarito` com fórmulas simples (`tbPomar[Coluna]`) |
+| `scripts/gabarito_simples.py` | Recria a aba `Gabarito` (A = `3-`, B = resposta com fórmula `tbPomar[Coluna]`) |
 | `pomar_alunos.xlsx` | Planilha de exemplo + aba `Gabarito` (Q03–Q20) com fórmulas vivas |
 
 ## Histórico de validação

@@ -107,8 +107,8 @@ for k, v in r.items(): print(f"{k:28s} {v}")
 ```
 
 ## 6. Fórmulas Excel pt-BR de referência (separador `;`)
-**Padrão de escrita:** coluna sempre como `tabela[coluna]` (ex.: `=MÉDIA(tbPomar[Massa (g)])`); fórmulas curtas,
-quebrando contas grandes em células auxiliares (Q1, Q3, IQR, limites) e apontando para elas; sem `ARRED`.
+**Padrão de entrega:** no Excel, só duas colunas: A = `3-`, B = resposta com a fórmula (sem cabeçalho, cores ou auxiliares).
+Coluna sempre como `tabela[coluna]` (ex.: `=MÉDIA(tbPomar[Massa (g)])`); fórmula curta, pode apontar para outra resposta; sem `ARRED`.
 
 | Medida | Fórmula |
 |---|---|

@@ -25,7 +25,7 @@
 
 **Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas.**
 
-Excel: aba `Gabarito` gerada por `scripts/gabarito_simples.py` (fórmulas simples, `tbPomar[Coluna]`).**
+Excel: aba `Gabarito` básica (A = `3-`, B = resposta com fórmula), gerada por `scripts/gabarito_simples.py`.**
 
 ## Modelo para `questoes/Qxx.md`
 
