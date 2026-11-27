@@ -80,4 +80,15 @@ Troque `H` pela coluna da variável (intervalo `Pomar!$H$2:$H$5001`).
 | Q10 outliers | `=SOMARPRODUTO((H<Q1-1,5*(Q3-Q1))+(H>Q3+1,5*(Q3-Q1)))` |
 | Q11 IQR/DP | `=(QUARTIL.INC(H;3)-QUARTIL.INC(H;1))/DESVPAD.A(H)` |
 
+## Normal teórica (μ e σ dados no enunciado) [Q13–Q19]
+| Pedido | Excel pt-BR |
+|---|---|
+| P(X ≤ a) | `=DIST.NORM.N(a;μ;σ;VERDADEIRO)` |
+| P(X > a) | `=1-DIST.NORM.N(a;μ;σ;VERDADEIRO)` |
+| P(a < X < b) | `=DIST.NORM.N(b;μ;σ;VERDADEIRO)-DIST.NORM.N(a;μ;σ;VERDADEIRO)` |
+| P(X < a) + P(X > b) | `=DIST.NORM.N(a;μ;σ;VERDADEIRO)+1-DIST.NORM.N(b;μ;σ;VERDADEIRO)` |
+| escore z | `=PADRONIZAR(x;μ;σ)` |
+| esperado em n casos | `=n*P` → arredondar para inteiro |
+| valor para uma probabilidade | `=INV.NORM.N(p;μ;σ)` |
+
 > Ao gravar via openpyxl, as funções novas precisam do prefixo `_xlfn.` (`_xlfn.STDEV.S`, `_xlfn.MODE.SNGL`, `_xlfn.NORM.DIST`, `_xlfn.QUARTILE.INC`). Sem ele, o Excel mostra `#NOME?`.

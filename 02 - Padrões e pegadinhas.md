@@ -29,6 +29,10 @@
 > (DESVPAD.A, MODO.ÚNICO, ≤ inclusivo, ≥/<, normal com s amostral arredondada para inteiro, CURT em excesso,
 > outliers com QUARTIL.INC e 1,5·IQR, razão IQR/s, George & Mallery ±2). As linhas alternativas (x.1, x.2) NÃO foram necessárias.
 
+- **Normal teórica sem planilha** [Q13–Q19]: o enunciado dá μ e σ (“simétrica, em formato de sino”) e pede
+  probabilidades: ≤ x, > x, entre a e b, z-score com sentido, soma de duas caudas e contagem esperada (P × n).
+  Não há amostra: usar o σ dado. Software e tabela z (2 casas) diferem na 2ª casa do %. ⏳ aguardando gabarito.
+
 ## C. Pegadinhas confirmadas (✅ = validada pelo gabarito oficial)
 - **“Lembrando que é uma amostra”** [Q04] → `DESVPAD.A` (n−1). Na Massa, A e P só diferem na 4ª casa (20,7426 × 20,7405).
 - **“no máximo 1 DP (inclusivo), para mais ou para menos”** [Q06] → `ABS(x−média) <= s` (≤, não <).
@@ -36,6 +40,10 @@
 - **Curtose** [Q09]: o Excel `CURT` dá curtose **em excesso** (normal = 0). Se as alternativas tiverem um valor ≈ 3 a mais, é a outra definição.
 - **Outliers** [Q10]: regra 1,5·IQR com `QUARTIL.INC`. Na Massa, INC = EXC (mesmo resultado); conferir nas outras variáveis, porque pode mudar.
 - **“IRQ / símbolo”** [Q11] = IQR dividido pelo DP amostral (o símbolo é σ ou s), não só o IQR.
+
+- **z-score com sentido** [Q14]: “a quantos DP e em que sentido” → valor + sinal (acima/abaixo). ⏳
+- **Duas situações excludentes** [Q18]: “cair em uma dessas duas” → somar as caudas (limites com z diferentes). ⏳
+- **Enunciado com erro de digitação** [Q17]: “entre a média de 36” → ler “entre a média e 36”; registrar a alternativa. ⏳
 
 ## D. Estilo do professor / das alternativas
 - As questões parecem ser de resposta numérica aberta (sem alternativas nos enunciados enviados até Q11).

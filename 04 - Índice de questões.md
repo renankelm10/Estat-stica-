@@ -14,7 +14,15 @@
 | 11 | IQR / DP | 1,1667 | razão, não só o IQR | idem |
 | 12 | George & Mallery (múltipla escolha) | alternativa 5: não deve usar (curtose 2,32 > 2) | reaproveita Q09–Q11 | idem |
 
-**Status: Q03–Q12 ✅ todas corretas no gabarito oficial.**
+| 13 | ônibus: P(X ≤ 25), N(32; 6) | 12,17 % | ≤ = < (contínua) | `questoes/Q13-Q19 Ônibus (normal).md` |
+| 14 | z de 42 min | +1,67 (acima da média) | pede valor **e** sentido | idem |
+| 15 | P(X > 42) | 4,78 % | cauda direita = 1 − acumulada | idem |
+| 16 | P(28 < X < 38) | 58,89 % | diferença de acumuladas | idem |
+| 17 | P(média < X < 36) | 24,75 % (alt.: 28–36 = 49,50 %) | enunciado com erro de digitação | idem |
+| 18 | P(X < 22) + P(X > 40) | 13,90 % | somar caudas diferentes | idem |
+| 19 | 900 · P(X ≥ 45) | ≈ 14 viagens (13,62) | esperado → inteiro | idem |
+
+**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q19 ⏳ aguardando gabarito.**
 
 ## Modelo para `questoes/Qxx.md`
 

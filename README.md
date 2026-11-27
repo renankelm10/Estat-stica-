@@ -28,3 +28,4 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 | Questionário | Resultado |
 |---|---|
 | 1: Pomar de laranjas / Massa dos frutos (Q03–Q12) | ✅ 10/10 |
+| 2: Ônibus Intercamp / normal teórica (Q13–Q19) | ⏳ aguardando gabarito |

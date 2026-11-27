@@ -32,7 +32,12 @@
 | “IRQ/σ”, “IQR / oscilação típica” | razão IQR ÷ s | normal ≈ **1,349** |
 | “critério de George & Mallery” | assimetria **e** curtose entre −2 e +2 → pode usar a normal | |
 
-✅ = validado no gabarito oficial.
+| “simétrica em torno da média, em formato de sino, com média μ e desvio-padrão σ” (sem planilha) | normal teórica com os parâmetros dados | `DIST.NORM.N(x;μ;σ;VERDADEIRO)` |
+| “a quantos desvios-padrão, e em que sentido” | z = (x − μ)/σ, com sinal (acima/abaixo) | `PADRONIZAR(x;μ;σ)` |
+| “chance de cair em uma dessas duas situações” (abaixo de a **ou** acima de b) | soma das duas caudas | `DIST.NORM.N(a;…)+1-DIST.NORM.N(b;…)` |
+| “em quantas das n viagens/casos” | esperado = n × P → inteiro | `=n*P` |
+
+✅ = validado no gabarito oficial (as 4 linhas da normal teórica, Q13–Q19, ainda aguardam gabarito).
 
 ## 3. Pegadinhas confirmadas ✅
 - **Amostra → n−1.** Use `DESVPAD.A`, salvo se disser “população”.
@@ -133,3 +138,4 @@ for k, v in r.items(): print(f"{k:28s} {v}")
 | Questionário | Resultado | Lições novas |
 |---|---|---|
 | 1 — Pomar/Massa | 10/10 ✅ | todas as regras das §2–§3 confirmadas |
+| 2 — Ônibus Intercamp (normal teórica, Q13–Q19) | ⏳ aguardando | μ = 32, σ = 6: 12,17 % · +1,67 · 4,78 % · 58,89 % · 24,75 % · 13,90 % · 14 viagens |
