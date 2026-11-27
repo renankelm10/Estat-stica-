@@ -36,7 +36,9 @@ Colunas D-A: `Amostra`, `Valor 1` … `Valor 10`.
 - Linha “cód.” = código da versão da questão (vem no enunciado; confirmar).
 - Abas de dados estão **protegidas sem senha**; só a área de resposta e as tabelas estão desbloqueadas.
   **Não** desproteger nem apagar nada; não mexer na coluna “Fórmula”.
-- `Aux1`–`Aux5` da `tbRadio` estão vazias e liberadas → colunas auxiliares para a contagem prática (Aula 10).
+- `Aux1`–`Aux5` da `tbRadio` estão vazias mas **BLOQUEADAS** (aba protegida). Não desproteger: fazer a contagem direto na
+  célula de resposta com `SOMA((cond1)*(cond2)…)` matricial. “Ao menos um X” = perfil − perfil sem nenhum X.
+- 5 faixas ⇔ `tbRadio[Faixa 5]<>""` (conferido: nenhum bloco tem faixa vazia no meio).
 
 ## 3. ⚠️ Armadilhas (dados escondidos)
 | # | Onde | O que é | Como evitar |
@@ -55,4 +57,5 @@ Se uma conta usar n = 6.250, 6.251 ou 15 valores por amostra, caiu na armadilha.
 2. Código de cada questão na célula “cód.”.
 3. Cada subquestão: fórmula na célula de resposta, com `tabela[coluna]` e só funções das aulas (`05 - P2…`).
 4. Calcular antes em Python lendo **só as tabelas** (openpyxl: ler `ws.tables[...]`.ref) e conferir com o Excel recalculado.
-5. Não alterar nada fora das células de resposta. Só gravar no arquivo com autorização do usuário.
+5. Entregar a versão recalculada (LibreOffice preserva tabelas, proteção e fontes) para os valores aparecerem.
+6. Não alterar nada fora das células de resposta. Só gravar no arquivo com autorização do usuário.
