@@ -23,7 +23,7 @@ Registro completo dos lotes de 2026 = **população**. Variável: **Alvura (%)**
 | cód. | N16 | 8962 | — |
 | 5-a | N17 | **1,965** | `=DESVPAD.P(A)` (população!) |
 | 5-b | N18 | **72,20 %** (3.610) | `=(CONT.SE(A;">="&MÉDIA(A)-N17)-CONT.SE(A;">"&MÉDIA(A)+N17))/CONT.VALORES(A)` |
-| 5-c | N19 | **6,557 %** | `=DIST.NORM.N(82;MÉDIA(A);N17;VERDADEIRO)` |
+| 5-c | N19 | **6,586 %** | `=DIST.NORM.N(82;MÉDIA(A);N17;VERDADEIRO)` |
 | 5-d | N20 | **53,79 %** | `=DIST.NORM.N(87;MÉDIA(A);N17;VERDADEIRO)-DIST.NORM.N(84;MÉDIA(A);N17;VERDADEIRO)` |
 | 5-e | N21 | **88,19** | `=INV.NORM.N(0,95;MÉDIA(A);N17)` |
 | 5-f | N22 | **1,027** | `=CURT(A)` |
