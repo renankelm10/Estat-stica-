@@ -9,7 +9,7 @@ Guia para qualquer IA (Claude, Gemini, ChatGPT…) resolver questionários de **
 4. Confira as pegadinhas (seção 3) antes de responder.
 
 Link direto (raw) para o guia, para IAs que leem por URL:
-`https://raw.githubusercontent.com/renankelm10/estatistica-briefing/main/GUIA%20-%20Estat%C3%ADstica%20(Claude%20navegador).md`
+`https://raw.githubusercontent.com/renankelm10/Estat-stica-/main/GUIA%20-%20Estat%C3%ADstica%20(Claude%20navegador).md`
 
 ## Estrutura
 | Arquivo | Conteúdo |
