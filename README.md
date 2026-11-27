@@ -22,10 +22,11 @@ Link direto (raw) para o guia, para IAs que leem por URL:
 | `04 - Índice de questões.md` | Questões resolvidas e status |
 | `questoes/` | Resolução detalhada por bloco de questões |
 | `scripts/gabarito_simples.py` | Recria a aba `Gabarito` (A = `3-`, B = resposta com fórmula `tbPomar[Coluna]`) |
-| `pomar_alunos.xlsx` | Planilha de exemplo + aba `Gabarito` (Q03–Q20) com fórmulas vivas |
+| `pomar_alunos.xlsx` | Planilha de exemplo + aba `Gabarito` (Q03–Q28) com fórmulas vivas |
 
 ## Histórico de validação
 | Questionário | Resultado |
 |---|---|
 | 1: Pomar de laranjas / Massa dos frutos (Q03–Q12) | ✅ 10/10 |
 | 2: Ônibus Intercamp / normal teórica (Q13–Q20) | ✅ 8/8 |
+| 3: Acidez Hamlin / normal inversa × amostra (Q21–Q28) | ⏳ aguardando gabarito |

@@ -88,6 +88,10 @@ Troque `H` pela coluna da variável (intervalo `Pomar!$H$2:$H$5001`).
 | escore z | `=PADRONIZAR(x;μ;σ)` |
 | esperado em n casos | `=n*P` → arredondar para inteiro |
 | valor para uma probabilidade | `=INV.NORM.N(p;μ;σ)` |
+| z para uma probabilidade | `=INV.NORM.P(p)` |
+| x% menores / x% maiores / faixa central c% | `p = x` / `p = 1-x` / limite inferior `p = (1-c)/2` |
+| % de um grupo que atinge um limite [Q26] | `=CONT.SES(tbPomar[Variedade];"Hamlin";tbPomar[Acidez (%)];">="&B21)/CONT.SE(tbPomar[Variedade];"Hamlin")` |
+| DP de um grupo [Q27] | `{=DESVPAD.A(SE(tbPomar[Variedade]="Hamlin";tbPomar[Acidez (%)]))}` (matricial; no 365 basta Enter) |
 | comparar dois grupos [Q20] | `=PADRONIZAR(x1;μ1;σ1)` × `=PADRONIZAR(x2;μ2;σ2)` → maior z = mais fora do padrão |
 
 > Ao gravar via openpyxl, as funções novas precisam do prefixo `_xlfn.` (`_xlfn.STDEV.S`, `_xlfn.MODE.SNGL`, `_xlfn.NORM.DIST`, `_xlfn.QUARTILE.INC`). Sem ele, o Excel mostra `#NOME?`.

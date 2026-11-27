@@ -14,6 +14,7 @@ import re
 from pathlib import Path
 
 import openpyxl
+from openpyxl.worksheet.formula import ArrayFormula
 
 ARQ = Path(__file__).resolve().parent.parent / "pomar_alunos.xlsx"
 M = "tbPomar[Massa (g)]"
@@ -40,13 +41,23 @@ L = [
     ("18", "=DIST.NORM.N(22;32;6;VERDADEIRO)+1-DIST.NORM.N(40;32;6;VERDADEIRO)", "0.00%"),
     ("19", "=(1-DIST.NORM.N(45;32;6;VERDADEIRO))*900", "0"),
     ("20", '=SE(PADRONIZAR(31;24;4)>PADRONIZAR(41;32;6);"Alternativa 1: noturna (1,75 DP contra 1,50)";"Diurna")', "General"),
+    # Q21–Q28: acidez Hamlin, referência histórica N(0,88; 0,12). Linha B19 = Q21, B21 = Q23, B24 = Q26, B25 = Q27.
+    ("21", "=INV.NORM.N(0,1;0,88;0,12)", "0.0000"),
+    ("22", "=PADRONIZAR(B19;0,88;0,12)", "0.0000"),
+    ("23", "=INV.NORM.N(0,85;0,88;0,12)", "0.0000"),
+    ("24", "=INV.NORM.N(0,005;0,88;0,12)", "0.0000"),
+    ("25", "=INV.NORM.P(0,9)", "0.0000"),
+    ("26", '=CONT.SES(tbPomar[Variedade];"Hamlin";tbPomar[Acidez (%)];">="&B21)/CONT.SE(tbPomar[Variedade];"Hamlin")', "0.00%"),
+    ("27", '{=INV.NORM.N(0,85;MÉDIASES(tbPomar[Acidez (%)];tbPomar[Variedade];"Hamlin");DESVPAD.A(SE(tbPomar[Variedade]="Hamlin";tbPomar[Acidez (%)])))}', "0.0000"),
+    ("28", '=SE(B24<0,15;"Alternativa 3: 12,93% < 15%; acidez mínima cai para 0,9807%";"Revisar")', "General"),
 ]
 
 PT_EN = [  # nomes mais longos primeiro
     ("CONT.SES", "COUNTIFS"), ("CONT.SE", "COUNTIF"), ("CONT.NÚM", "COUNT"),
     ("DESVPAD.A", "_xlfn.STDEV.S"), ("MODO.ÚNICO", "_xlfn.MODE.SNGL"),
     ("DIST.NORM.N", "_xlfn.NORM.DIST"), ("QUARTIL.INC", "_xlfn.QUARTILE.INC"),
-    ("PADRONIZAR", "STANDARDIZE"), ("CURT", "KURT"), ("MÉDIA", "AVERAGE"), ("SE", "IF"),
+    ("INV.NORM.N", "_xlfn.NORM.INV"), ("INV.NORM.P", "_xlfn.NORM.S.INV"), ("MÉDIASES", "AVERAGEIFS"),
+    ("PADRONIZAR", "STANDARDIZE"), ("CURT", "KURT"), ("MÉDIA", "AVERAGE"), ("SE", "IF"), ("E", "AND"),
 ]
 
 
@@ -68,7 +79,12 @@ def main():
         del wb["Gabarito"]
     ws = wb.create_sheet("Gabarito")
     for num, pt, fmt in L:
-        ws.append([f"{num}-", para_excel(pt)])
+        if pt.startswith("{"):  # fórmula matricial (Ctrl+Shift+Enter): {=...}
+            ws.append([f"{num}-", None])
+            r = ws.max_row
+            ws.cell(r, 2).value = ArrayFormula(f"B{r}", para_excel(pt[1:-1]))
+        else:
+            ws.append([f"{num}-", para_excel(pt)])
         ws.cell(ws.max_row, 2).number_format = fmt
     ws.column_dimensions["B"].width = 14
     wb.save(ARQ)

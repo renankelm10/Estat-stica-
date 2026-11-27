@@ -22,8 +22,16 @@
 | 18 | P(X < 22) + P(X > 40) | 13,90 % | somar caudas diferentes | idem |
 | 19 | 900 · P(X ≥ 45) | ≈ 14 viagens (13,62) | esperado → inteiro | idem |
 | 20 | diurna (41; N(32;6)) × noturna (31; N(24;4)) | alternativa 1: noturna, z 1,75 × 1,50 | comparar por z; alternativas trocam rótulos | idem |
+| 21 | acidez: limite dos 10% menores, N(0,88; 0,12) | 0,7262 % | normal inversa | `questoes/Q21-Q28 Acidez Hamlin.md` |
+| 22 | z desse limite | −1,2816 (abaixo) | sentido negativo | idem |
+| 23 | mínimo dos 15% maiores | 1,0044 % | percentil 0,85 | idem |
+| 24 | limite inferior da faixa central 99% | 0,5709 % | percentil 0,005 | idem |
+| 25 | z que reúne +40% acima da média | 1,2816 | 0,5 + 0,4 = 0,9 | idem |
+| 26 | % Hamlin 2026 ≥ 1,0044 | 12,93 % | filtro Hamlin, ≥ | idem |
+| 27 | mínimo do concentrado com média/DP Hamlin 2026 | 0,9807 % | DESVPAD.A filtrado | idem |
+| 28 | referência ainda serve? | alternativa 3 | reaproveita 23, 26, 27 | idem |
 
-**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas.**
+**Status: Q03–Q12 ✅ todas corretas no gabarito oficial. Q13–Q20 ✅ todas corretas. Q21–Q28 ⏳ aguardando gabarito.**
 
 Excel: aba `Gabarito` básica (A = `3-`, B = resposta com fórmula), gerada por `scripts/gabarito_simples.py`.**
 

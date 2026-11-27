@@ -36,6 +36,9 @@
 | “a quantos desvios-padrão, e em que sentido” | z = (x − μ)/σ, com sinal (acima/abaixo) | `PADRONIZAR(x;μ;σ)` |
 | “chance de cair em uma dessas duas situações” (abaixo de a **ou** acima de b) | soma das duas caudas | `DIST.NORM.N(a;…)+1-DIST.NORM.N(b;…)` |
 | “em quantas das n viagens/casos” | esperado = n × P → inteiro | `=n*P` |
+| “os x% menores / maiores”, “abaixo de qual valor / valor mínimo” | normal inversa no percentil x ou 1 − x | `INV.NORM.N(p;μ;σ)` |
+| “faixa central que reúne c%” | limites nos percentis (1 − c)/2 e (1 + c)/2 | `INV.NORM.N` |
+| “partindo da média e subindo, quantos DP para reunir mais x%” | z no percentil 0,5 + x | `INV.NORM.P(0,5+x)` |
 | “a mais fora do padrão em relação à própria linha/grupo” | maior escore z (cada um com sua média e DP) | `PADRONIZAR` de cada um |
 
 ✅ = validado no gabarito oficial (inclusive as 4 linhas da normal teórica, Q13–Q20).
@@ -143,3 +146,4 @@ Coluna sempre como `tabela[coluna]` (ex.: `=MÉDIA(tbPomar[Massa (g)])`); fórmu
 |---|---|---|
 | 1 — Pomar/Massa | 10/10 ✅ | todas as regras das §2–§3 confirmadas |
 | 2 — Ônibus Intercamp (normal teórica, Q13–Q20) | 8/8 ✅ | μ = 32, σ = 6: 12,17 % · +1,67 · 4,78 % · 58,89 % · 24,75 % · 13,90 % · 14 viagens · Q20 alternativa 1 (z 1,75 × 1,50) |
+| 3 — Acidez Hamlin (histórica N(0,88; 0,12) × amostra, Q21–Q28) | ⏳ aguardando | 0,7262 · −1,2816 · 1,0044 · 0,5709 · 1,2816 · 12,93 % · 0,9807 · alternativa 3 |
