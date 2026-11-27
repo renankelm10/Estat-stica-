@@ -55,6 +55,7 @@ Colunas D-A: `Amostra`, `Valor 1` … `Valor 10`.
 Se uma conta usar n = 6.250, 6.251 ou 15 valores por amostra, caiu na armadilha.
 
 ## 4. Checklist de preenchimento
+0. **4 algarismos significativos no formato da célula**: < 10 % → `0.000%` (6,586 %, 9,180 %); 10–99 % → `0.00%`; ex.: 1,965 → `0.000`, 88,19 → `0.00`. Conferir todos depois de preencher.
 1. Dados pessoais em Instruções C2:C5.
 2. Código de cada questão na célula “cód.”.
 3. Cada subquestão: fórmula na célula de resposta, com `tabela[coluna]` e só funções das aulas (`05 - P2…`).
