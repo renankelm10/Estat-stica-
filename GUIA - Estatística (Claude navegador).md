@@ -4,6 +4,7 @@
 > (ou suba como arquivo de conhecimento) e envie a planilha nova + as questões.
 > Validado em 7 blocos (Q03–Q50): **48/48 corretas no gabarito oficial**.
 > Temas da P2 e **funções permitidas**: ver `05 - P2: temas e funções das aulas.md`.
+> **Planilha da P2:** mapa e armadilhas em `06 - P2 planilha: mapa e armadilhas.md` — sempre `tabela[coluna]`; há 1.250 linhas e colunas L:P escondidas (fonte branca) fora das tabelas.
 
 ---
 

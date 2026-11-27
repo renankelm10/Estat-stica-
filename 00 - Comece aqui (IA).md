@@ -15,6 +15,7 @@ Seu objetivo é acertar a resposta **e** deixar registrada a fórmula que leva a
 3. `02 - Padrões e pegadinhas.md`: padrões de enunciado/resposta já identificados. **É o arquivo mais importante.**
 4. `03 - Formulário.md`: fórmulas Excel/estatísticas que já funcionaram.
 5. `05 - P2: temas e funções das aulas.md`: **só use funções desta lista**.
+5b. `06 - P2 planilha: mapa e armadilhas.md`: **onde responder e dados escondidos da planilha da P2** (ler antes de calcular).
 6. `04 - Índice de questões.md`: lista de todas as questões resolvidas, com link para `questoes/Qxx.md`.
 
 ## Fluxo para cada questão nova
